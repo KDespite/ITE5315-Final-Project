@@ -209,19 +209,93 @@ app.post("/add", (req, res) => {
     `);
 });
 
-// GET all products from MongoDB Atlas
+// GET all products with pagination, filtering and sorting
 app.get("/api/products", async (req, res) => {
     try {
-        const products = await Product.find();
+        // Get page and limit from query parameters
+        const page = req.query.page === undefined ? 1 : Number(req.query.page);
+        const limit = req.query.limit === undefined ? 10 : Number(req.query.limit);
+
+        // Validate page and limit
+        if (page < 1 || limit < 1 || limit > 50 ||
+            !Number.isInteger(page) || !Number.isInteger(limit)) {
+            return res.status(400).json({
+                error: "Invalid page or limit. Maximum limit is 50."
+            });
+        }
+
+        // Filter products
+        const filter = {};
+
+        if (req.query.category) {
+            filter.category = req.query.category;
+        }
+
+        if (req.query.currency) {
+            filter.currency = req.query.currency;
+        }
+
+        // Sorting
+        const sort = {};
+        const sortField = req.query.sort || "id";
+        const order = req.query.order === "desc" ? -1 : 1;
+
+        const allowedFields = ["id", "name", "price", "category", "rating"];
+
+        if (!allowedFields.includes(sortField)) {
+            return res.status(400).json({
+                error: "Invalid sorting field"
+            });
+        }
+
+        sort[sortField] = order;
+
+        // Count matching products
+        const total = await Product.countDocuments(filter);
+
+        // Retrieve products
+        const products = await Product.find(filter)
+            .sort(sort)
+            .skip((page - 1) * limit)
+            .limit(limit);
 
         res.status(200).json({
-            count: products.length,
-            products: products
+            success: true,
+            data: products,
+            pagination: {
+                page: page,
+                limit: limit,
+                total: total,
+                totalPages: Math.ceil(total / limit)
+            }
         });
 
     } catch (error) {
         res.status(500).json({
-            message: "Error retrieving products",
+            error: "Unable to retrieve products"
+        });
+    }
+});
+
+// GET one product by ID from MongoDB Atlas
+app.get("/api/products/:id", async (req, res) => {
+    try {
+        const id = Number(req.params.id);
+
+        const product = await Product.findOne({ id: id });
+
+        if (!product) {
+            return res.status(404).json({
+                error: "Product not found"
+            });
+        }
+
+        res.status(200).json({
+            product: product
+        });
+
+    } catch (error) {
+        res.status(500).json({
             error: error.message
         });
     }
@@ -230,7 +304,36 @@ app.get("/api/products", async (req, res) => {
 // POST a new product to MongoDB Atlas
 app.post("/api/products", async (req, res) => {
     try {
-        const newProduct = await Product.create(req.body);
+        const { id, name, sku, category, price, currency } = req.body;
+
+        // Validate required fields
+        if (!id || !name || !sku || !category ||
+            price === undefined || !currency) {
+            return res.status(400).json({
+                error: "All required fields must be provided"
+            });
+        }
+
+        // Validate product ID
+        if (!Number.isInteger(Number(id)) || Number(id) <= 0) {
+            return res.status(400).json({
+                error: "Product ID must be a positive integer"
+            });
+        }
+
+        // Validate price
+        if (isNaN(Number(price)) || Number(price) < 0) {
+            return res.status(400).json({
+                error: "Price must be a valid non-negative number"
+            });
+        }
+
+        // Create new product
+        const newProduct = await Product.create({
+            ...req.body,
+            id: Number(id),
+            price: Number(price)
+        });
 
         res.status(201).json({
             message: "Product created successfully",
@@ -238,6 +341,12 @@ app.post("/api/products", async (req, res) => {
         });
 
     } catch (error) {
+        if (error.code === 11000) {
+            return res.status(409).json({
+                error: "Product ID or SKU already exists"
+            });
+        }
+
         res.status(400).json({
             message: "Unable to create product",
             error: error.message
@@ -245,6 +354,61 @@ app.post("/api/products", async (req, res) => {
     }
 });
 
+// PUT - Update a product in MongoDB Atlas
+app.put("/api/products/:id", async (req, res) => {
+    try {
+        const id = Number(req.params.id);
+
+        const updatedProduct = await Product.findOneAndUpdate(
+            { id: id },
+            { $set: req.body },
+            { new: true, runValidators: true }
+        );
+
+        if (!updatedProduct) {
+            return res.status(404).json({
+                error: "Product not found"
+            });
+        }
+
+        res.status(200).json({
+            message: "Product updated successfully",
+            product: updatedProduct
+        });
+
+    } catch (error) {
+        res.status(400).json({
+            error: error.message
+        });
+    }
+});
+
+// DELETE - Remove a product from MongoDB Atlas
+app.delete("/api/products/:id", async (req, res) => {
+    try {
+        const id = Number(req.params.id);
+
+        const deletedProduct = await Product.findOneAndDelete({
+            id: id
+        });
+
+        if (!deletedProduct) {
+            return res.status(404).json({
+                error: "Product not found"
+            });
+        }
+
+        res.status(200).json({
+            message: "Product deleted successfully",
+            product: deletedProduct
+        });
+
+    } catch (error) {
+        res.status(500).json({
+            error: error.message
+        });
+    }
+});
 
 // 404 handler
 app.use((req, res) => {

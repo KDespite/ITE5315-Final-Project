@@ -155,3 +155,75 @@ Asn2-Osei/
 Development is being completed in phases according to the ITE5315 Individual Final Project requirements.
 
 The current focus is database integration, REST API functionality, API testing, and preparation for JWT-based security implementation.
+
+
+## Phase 2 – Database Integration and REST API
+
+### Project Progress
+
+Phase 2 focuses on implementing persistent CRUD operations using Node.js, Express, Mongoose and MongoDB Atlas.
+
+### Database
+- Database: `ITE5315_FinalProject`
+- Collection: `products`
+- Total imported product records: 150
+
+### Implemented API Features
+- Retrieve all products.
+- Retrieve a single product by ID.
+- Create a new product.
+- Update an existing product.
+- Delete a product.
+- Pagination with a default limit of 10 and maximum limit of 50.
+- Filtering by category and currency.
+- Combined filtering.
+- Sorting by supported product fields.
+
+### Testing
+The API was tested using Postman. Tests confirmed successful product creation, retrieval, updating and deletion. Pagination, filtering, sorting and several invalid query scenarios were also tested.
+
+### Remaining Work
+- Complete malformed ID and request-body validation.
+- Implement centralized error-handling middleware.
+- Organize routes, controllers and services into separate files.
+- Export the updated Postman collection.
+- Complete final project documentation.
+
+
+## Phase 2 Progress Reflection
+
+During Phase 2, I focused on connecting my Product Inventory Explorer API to MongoDB Atlas and implementing CRUD operations using Node.js, Express and Mongoose.
+
+I successfully imported 150 product records into MongoDB Atlas and implemented endpoints to create, retrieve, update and delete products. I also tested pagination, filtering by category and currency, combined filtering, and sorting by price.
+
+Postman helped me test the API endpoints and verify database operations. I also learned how to troubleshoot validation issues and confirm that updates and deletions were reflected in the database.
+
+I still need to complete some validation and error-handling improvements, organize routes, controllers and services into separate files, and finalize the Postman collection.
+
+Overall, this phase has improved my understanding of REST API development, MongoDB persistence, Mongoose and API testing.
+
+
+## Phase 2 API Route Documentation
+
+| HTTP Method | Endpoint | Description | Expected Status |
+|---|---|---|---|
+| GET | `/api/products` | Retrieve all products with pagination, filtering and sorting | 200 |
+| GET | `/api/products/:id` | Retrieve a product by ID | 200 / 404 |
+| POST | `/api/products` | Create a new product | 201 / 400 |
+| PUT | `/api/products/:id` | Update an existing product | 200 / 400 / 404 |
+| DELETE | `/api/products/:id` | Delete an existing product | 200 / 404 |
+
+### Query Parameters
+
+| Parameter | Description | Example |
+|---|---|---|
+| `page` | Page number, starting at 1 | `page=1` |
+| `limit` | Products per page, maximum 50 | `limit=10` |
+| `category` | Filter by product category | `category=general merchandise` |
+| `currency` | Filter by currency | `currency=GBP` |
+| `sort` | Field used to sort products | `sort=price` |
+| `order` | Sorting direction | `order=desc` |
+
+### API Base URL
+
+`http://localhost:5500`

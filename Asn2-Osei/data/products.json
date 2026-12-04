@@ -1,1352 +1,4165 @@
 [
   {
-    "productId":10002,
-    "name":"INFLATABLE POLITICAL GLOBE",
-    "averagePrice":1.09,
-    "totalQuantitySold":860,
-    "transactionCount":71,
-    "country":"France",
-    "currency":"GBP"
-  },
-  {
-    "productId":10080,
-    "name":"GROOVY CACTUS INFLATABLE",
-    "averagePrice":0.41,
-    "totalQuantitySold":303,
-    "transactionCount":22,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":10120,
-    "name":"DOGGY RUBBER",
-    "averagePrice":0.21,
-    "totalQuantitySold":193,
-    "transactionCount":30,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":10125,
-    "name":"MINI FUNKY DESIGN TAPES",
-    "averagePrice":0.86,
-    "totalQuantitySold":1296,
-    "transactionCount":94,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":10133,
-    "name":"COLOURING PENCILS BROWN TUBE",
-    "averagePrice":0.65,
-    "totalQuantitySold":2867,
-    "transactionCount":198,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":10135,
-    "name":"COLOURING PENCILS BROWN TUBE",
-    "averagePrice":1.41,
-    "totalQuantitySold":2231,
-    "transactionCount":179,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":11001,
-    "name":"ASSTD DESIGN RACING CAR PEN",
-    "averagePrice":1.89,
-    "totalQuantitySold":1615,
-    "transactionCount":115,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":15030,
-    "name":"FAN BLACK FRAME",
-    "averagePrice":0.29,
-    "totalQuantitySold":143,
-    "transactionCount":13,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":15034,
-    "name":"PAPER POCKET TRAVELING FAN",
-    "averagePrice":0.37,
-    "totalQuantitySold":6591,
-    "transactionCount":138,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":15036,
-    "name":"ASSORTED COLOURS SILK FAN",
-    "averagePrice":1.07,
-    "totalQuantitySold":23826,
-    "transactionCount":519,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":15039,
-    "name":"SANDALWOOD FAN",
-    "averagePrice":1.24,
-    "totalQuantitySold":2091,
-    "transactionCount":146,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16008,
-    "name":"SMALL FOLDING SCISSOR(POINTED EDGE)",
-    "averagePrice":0.14,
-    "totalQuantitySold":2892,
-    "transactionCount":70,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16010,
-    "name":"FOLDING CAMPING SCISSOR W\/KNIF & S",
-    "averagePrice":0.12,
-    "totalQuantitySold":30,
-    "transactionCount":3,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16011,
-    "name":"ANIMAL STICKERS",
-    "averagePrice":0.21,
-    "totalQuantitySold":1773,
-    "transactionCount":47,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16012,
-    "name":"FOOD\/DRINK SPONGE STICKERS",
-    "averagePrice":0.21,
-    "totalQuantitySold":1244,
-    "transactionCount":37,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16014,
-    "name":"SMALL CHINESE STYLE SCISSOR",
-    "averagePrice":0.4,
-    "totalQuantitySold":13328,
-    "transactionCount":54,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16015,
-    "name":"MEDIUM CHINESE STYLE SCISSOR",
-    "averagePrice":0.49,
-    "totalQuantitySold":662,
-    "transactionCount":24,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16016,
-    "name":"LARGE CHINESE STYLE SCISSOR",
-    "averagePrice":0.85,
-    "totalQuantitySold":1273,
-    "transactionCount":65,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16033,
-    "name":"MINI HIGHLIGHTER PENS",
-    "averagePrice":0.12,
-    "totalQuantitySold":840,
-    "transactionCount":4,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16043,
-    "name":"POP ART PUSH DOWN RUBBER",
-    "averagePrice":0.12,
-    "totalQuantitySold":98,
-    "transactionCount":2,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16045,
-    "name":"POPART WOODEN PENCILS ASST",
-    "averagePrice":0.04,
-    "totalQuantitySold":8900,
-    "transactionCount":69,
-    "country":"Belgium",
-    "currency":"GBP"
-  },
-  {
-    "productId":16046,
-    "name":"TEATIME PEN CASE & PENS",
-    "averagePrice":0.85,
-    "totalQuantitySold":68,
-    "transactionCount":17,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16048,
-    "name":"TEATIME ROUND PENCIL SHARPENER",
-    "averagePrice":0.33,
-    "totalQuantitySold":1461,
-    "transactionCount":69,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16049,
-    "name":"TEATIME GEL PENS ASST",
-    "averagePrice":0.24,
-    "totalQuantitySold":504,
-    "transactionCount":5,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16052,
-    "name":"TEATIME PUSH DOWN RUBBER",
-    "averagePrice":0.59,
-    "totalQuantitySold":479,
-    "transactionCount":13,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16054,
-    "name":"POPART RECT PENCIL SHARPENER ASST",
-    "averagePrice":0.13,
-    "totalQuantitySold":1166,
-    "transactionCount":33,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16216,
-    "name":"LETTER SHAPE PENCIL SHARPENER",
-    "averagePrice":0.15,
-    "totalQuantitySold":3333,
-    "transactionCount":45,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16218,
-    "name":"CARTOON  PENCIL SHARPENERS",
-    "averagePrice":0.27,
-    "totalQuantitySold":3821,
-    "transactionCount":64,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16219,
-    "name":"HOUSE SHAPE PENCIL SHARPENER",
-    "averagePrice":0.52,
-    "totalQuantitySold":3048,
-    "transactionCount":100,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16225,
-    "name":"RATTLE SNAKE EGGS",
-    "averagePrice":1.46,
-    "totalQuantitySold":815,
-    "transactionCount":104,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16235,
-    "name":"RECYCLED PENCIL WITH RABBIT ERASER",
-    "averagePrice":0.32,
-    "totalQuantitySold":3104,
-    "transactionCount":169,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16236,
-    "name":"KITTY PENCIL ERASERS",
-    "averagePrice":0.3,
-    "totalQuantitySold":1438,
-    "transactionCount":136,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16237,
-    "name":"SLEEPING CAT ERASERS",
-    "averagePrice":0.3,
-    "totalQuantitySold":4994,
-    "transactionCount":297,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16238,
-    "name":"PARTY TIME PENCIL ERASERS",
-    "averagePrice":0.31,
-    "totalQuantitySold":1398,
-    "transactionCount":136,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16254,
-    "name":"TRANSPARENT ACRYLIC TAPE DISPENSER",
-    "averagePrice":1.31,
-    "totalQuantitySold":40,
-    "transactionCount":17,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":16259,
-    "name":"PIECE OF CAMO STATIONERY SET",
-    "averagePrice":0.1,
-    "totalQuantitySold":3380,
-    "transactionCount":31,
-    "country":"EIRE",
-    "currency":"GBP"
-  },
-  {
-    "productId":17001,
-    "name":"HEAVENS SCENT FRAGRANCE OILS ASSTD",
-    "averagePrice":0.29,
-    "totalQuantitySold":72,
-    "transactionCount":1,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":17003,
-    "name":"BROCADE RING PURSE",
-    "averagePrice":0.36,
-    "totalQuantitySold":23056,
-    "transactionCount":242,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":17021,
-    "name":"NAMASTE SWAGAT INCENSE",
-    "averagePrice":0.29,
-    "totalQuantitySold":2427,
-    "transactionCount":57,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":17038,
-    "name":"PORCELAIN BUDAH INCENSE HOLDER",
-    "averagePrice":0.42,
-    "totalQuantitySold":1525,
-    "transactionCount":34,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":17096,
-    "name":"ASSORTED LAQUERED INCENSE HOLDERS",
-    "averagePrice":0.3,
-    "totalQuantitySold":2545,
-    "transactionCount":24,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":17174,
-    "name":"ASSTD RASTA KEY-CHAINS",
-    "averagePrice":0.42,
-    "totalQuantitySold":9,
-    "transactionCount":3,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":18007,
-    "name":"ESSENTIAL BALM 3.5g TIN IN ENVELOPE",
-    "averagePrice":0.27,
-    "totalQuantitySold":5884,
-    "transactionCount":31,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20615,
-    "name":"BLUE POLKADOT PASSPORT COVER",
-    "averagePrice":2.56,
-    "totalQuantitySold":309,
-    "transactionCount":95,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20616,
-    "name":"CHERRY BLOSSOM PASSPORT COVER",
-    "averagePrice":1.81,
-    "totalQuantitySold":194,
-    "transactionCount":71,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20617,
-    "name":"FIRST CLASS PASSPORT COVER",
-    "averagePrice":2.25,
-    "totalQuantitySold":93,
-    "transactionCount":43,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20618,
-    "name":"QUEEN OF THE SKIES PASSPORT COVER",
-    "averagePrice":2.03,
-    "totalQuantitySold":148,
-    "transactionCount":76,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20619,
-    "name":"TROPICAL PASSPORT COVER",
-    "averagePrice":2.14,
-    "totalQuantitySold":262,
-    "transactionCount":99,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20622,
-    "name":"VIPPASSPORT COVER",
-    "averagePrice":2.4,
-    "totalQuantitySold":186,
-    "transactionCount":52,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20652,
-    "name":"BLUE POLKADOT LUGGAGE TAG",
-    "averagePrice":1.56,
-    "totalQuantitySold":268,
-    "transactionCount":81,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20653,
-    "name":"CHERRY BLOSSOM LUGGAGE TAG",
-    "averagePrice":1.48,
-    "totalQuantitySold":73,
-    "transactionCount":33,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20654,
-    "name":"FIRST CLASS LUGGAGE TAG",
-    "averagePrice":1.38,
-    "totalQuantitySold":152,
-    "transactionCount":50,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20655,
-    "name":"QUEEN OF SKIES LUGGAGE TAG",
-    "averagePrice":1.72,
-    "totalQuantitySold":197,
-    "transactionCount":99,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20657,
-    "name":"TROPICAL LUGGAGE TAG",
-    "averagePrice":1.72,
-    "totalQuantitySold":73,
-    "transactionCount":33,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20658,
-    "name":"RED RETROSPOT LUGGAGE TAG",
-    "averagePrice":1.75,
-    "totalQuantitySold":434,
-    "transactionCount":108,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20659,
-    "name":"ECONOMY LUGGAGE TAG",
-    "averagePrice":1.63,
-    "totalQuantitySold":159,
-    "transactionCount":65,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20661,
-    "name":"BLUE POLKADOT PURSE",
-    "averagePrice":3.4,
-    "totalQuantitySold":44,
-    "transactionCount":33,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20662,
-    "name":"FIRST CLASS HOLIDAY PURSE",
-    "averagePrice":2.88,
-    "totalQuantitySold":31,
-    "transactionCount":20,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20663,
-    "name":"QUEEN OF THE SKIES HOLIDAY PURSE",
-    "averagePrice":2.69,
-    "totalQuantitySold":25,
-    "transactionCount":20,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20664,
-    "name":"TROPICAL HOLIDAY PURSE",
-    "averagePrice":2.54,
-    "totalQuantitySold":32,
-    "transactionCount":18,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20665,
-    "name":"RED RETROSPOT PURSE",
-    "averagePrice":4.07,
-    "totalQuantitySold":461,
-    "transactionCount":156,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20666,
-    "name":"ECONOMY HOLIDAY PURSE",
-    "averagePrice":1.71,
-    "totalQuantitySold":30,
-    "transactionCount":17,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20667,
-    "name":"CHERRY BLOSSOM PURSE",
-    "averagePrice":2.49,
-    "totalQuantitySold":20,
-    "transactionCount":16,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20668,
-    "name":"DISCO BALL CHRISTMAS DECORATION",
-    "averagePrice":0.16,
-    "totalQuantitySold":12979,
-    "transactionCount":222,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20669,
-    "name":"RED HEART LUGGAGE TAG",
-    "averagePrice":1.69,
-    "totalQuantitySold":304,
-    "transactionCount":101,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20670,
-    "name":"VIP HOLIDAY PURSE",
-    "averagePrice":3.24,
-    "totalQuantitySold":14,
-    "transactionCount":11,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20671,
-    "name":"BLUE TEATIME PRINT BOWL",
-    "averagePrice":1.25,
-    "totalQuantitySold":10,
-    "transactionCount":2,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20674,
-    "name":"GREEN POLKADOT BOWL",
-    "averagePrice":1.56,
-    "totalQuantitySold":1576,
-    "transactionCount":208,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20675,
-    "name":"BLUE POLKADOT BOWL",
-    "averagePrice":1.59,
-    "totalQuantitySold":3121,
-    "transactionCount":325,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20676,
-    "name":"RED RETROSPOT BOWL",
-    "averagePrice":1.63,
-    "totalQuantitySold":5076,
-    "transactionCount":456,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20677,
-    "name":"PINK POLKADOT BOWL",
-    "averagePrice":1.65,
-    "totalQuantitySold":3676,
-    "transactionCount":339,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20678,
-    "name":"LARGE BLACK DIAMANTE HAIRSLIDE",
-    "averagePrice":1.65,
-    "totalQuantitySold":4,
-    "transactionCount":1,
-    "country":"EIRE",
-    "currency":"GBP"
-  },
-  {
-    "productId":20679,
-    "name":"EDWARDIAN PARASOL RED",
-    "averagePrice":7.0,
-    "totalQuantitySold":1710,
-    "transactionCount":327,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20681,
-    "name":"PINK POLKADOT CHILDRENS UMBRELLA",
-    "averagePrice":4.21,
-    "totalQuantitySold":140,
-    "transactionCount":47,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20682,
-    "name":"RED RETROSPOT CHILDRENS UMBRELLA",
-    "averagePrice":4.02,
-    "totalQuantitySold":1241,
-    "transactionCount":239,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20684,
-    "name":"STRAWBERRY DREAM CHILDS UMBRELLA",
-    "averagePrice":3.54,
-    "totalQuantitySold":81,
-    "transactionCount":36,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20685,
-    "name":"DOORMAT RED RETROSPOT",
-    "averagePrice":8.95,
-    "totalQuantitySold":4092,
-    "transactionCount":699,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20686,
-    "name":"DOLLY MIXTURE CHILDREN'S UMBRELLA",
-    "averagePrice":3.86,
-    "totalQuantitySold":270,
-    "transactionCount":78,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20694,
-    "name":"FLORAL PINK MONSTER",
-    "averagePrice":5.08,
-    "totalQuantitySold":43,
-    "transactionCount":17,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20695,
-    "name":"FLORAL BLUE MONSTER",
-    "averagePrice":4.25,
-    "totalQuantitySold":5,
-    "transactionCount":4,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20696,
-    "name":"FLORAL SOFT CAR TOY",
-    "averagePrice":4.72,
-    "totalQuantitySold":54,
-    "transactionCount":30,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20697,
-    "name":"LITTLE GREEN MONSTER SOFT TOY",
-    "averagePrice":2.55,
-    "totalQuantitySold":21,
-    "transactionCount":13,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20698,
-    "name":"LITTLE PINK MONSTER SOFT TOY",
-    "averagePrice":2.55,
-    "totalQuantitySold":17,
-    "transactionCount":9,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20699,
-    "name":"MOUSEY LONG LEGS SOFT TOY",
-    "averagePrice":3.0,
-    "totalQuantitySold":97,
-    "transactionCount":41,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20700,
-    "name":"GREEN CAT FLORAL CUSHION COVER",
-    "averagePrice":4.98,
-    "totalQuantitySold":73,
-    "transactionCount":54,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20701,
-    "name":"PINK CAT FLORAL CUSHION COVER",
-    "averagePrice":4.07,
-    "totalQuantitySold":25,
-    "transactionCount":18,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20702,
-    "name":"PINK PADDED MOBILE",
-    "averagePrice":4.34,
-    "totalQuantitySold":135,
-    "transactionCount":43,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20703,
-    "name":"BLUE PADDED SOFT MOBILE",
-    "averagePrice":4.25,
-    "totalQuantitySold":1,
-    "transactionCount":1,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20704,
-    "name":"MR ROBOT SOFT TOY",
-    "averagePrice":5.85,
-    "totalQuantitySold":216,
-    "transactionCount":44,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20705,
-    "name":"MRS ROBOT SOFT TOY",
-    "averagePrice":4.81,
-    "totalQuantitySold":143,
-    "transactionCount":28,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20707,
-    "name":"CRAZY DAISY HEART DECORATION",
-    "averagePrice":1.09,
-    "totalQuantitySold":464,
-    "transactionCount":149,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20711,
-    "name":"JUMBO BAG TOYS",
-    "averagePrice":3.13,
-    "totalQuantitySold":5007,
-    "transactionCount":524,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20712,
-    "name":"JUMBO BAG WOODLAND ANIMALS",
-    "averagePrice":2.93,
-    "totalQuantitySold":9773,
-    "transactionCount":869,
-    "country":"Germany",
-    "currency":"GBP"
-  },
-  {
-    "productId":20713,
-    "name":"JUMBO BAG OWLS",
-    "averagePrice":2.77,
-    "totalQuantitySold":11444,
-    "transactionCount":667,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20716,
-    "name":"PARTY FOOD SHOPPER BAG",
-    "averagePrice":1.32,
-    "totalQuantitySold":400,
-    "transactionCount":74,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20717,
-    "name":"STRAWBERRY SHOPPER BAG",
-    "averagePrice":1.67,
-    "totalQuantitySold":2857,
-    "transactionCount":418,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20718,
-    "name":"RED RETROSPOT SHOPPER BAG",
-    "averagePrice":1.78,
-    "totalQuantitySold":4776,
-    "transactionCount":581,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20719,
-    "name":"WOODLAND CHARLOTTE BAG",
-    "averagePrice":1.21,
-    "totalQuantitySold":13308,
-    "transactionCount":848,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20723,
-    "name":"STRAWBERRY CHARLOTTE BAG",
-    "averagePrice":1.2,
-    "totalQuantitySold":9798,
-    "transactionCount":730,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20724,
-    "name":"RED RETROSPOT CHARLOTTE BAG",
-    "averagePrice":1.15,
-    "totalQuantitySold":17765,
-    "transactionCount":1047,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20725,
-    "name":"LUNCH BAG RED RETROSPOT",
-    "averagePrice":2.13,
-    "totalQuantitySold":19553,
-    "transactionCount":1595,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20726,
-    "name":"LUNCH BAG WOODLAND",
-    "averagePrice":2.18,
-    "totalQuantitySold":9933,
-    "transactionCount":1041,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20727,
-    "name":"LUNCH BAG  BLACK SKULL.",
-    "averagePrice":2.1,
-    "totalQuantitySold":12240,
-    "transactionCount":1328,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20728,
-    "name":"LUNCH BAG CARS BLUE",
-    "averagePrice":2.06,
-    "totalQuantitySold":11817,
-    "transactionCount":1174,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20731,
-    "name":"POSY CANDY BAG",
-    "averagePrice":1.09,
-    "totalQuantitySold":92,
-    "transactionCount":16,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20733,
-    "name":"GOLD MINI TAPE MEASURE",
-    "averagePrice":0.85,
-    "totalQuantitySold":1236,
-    "transactionCount":208,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20734,
-    "name":"SILVER MINI TAPE MEASURE",
-    "averagePrice":1.8,
-    "totalQuantitySold":158,
-    "transactionCount":27,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20735,
-    "name":"BLACK MINI TAPE MEASURE",
-    "averagePrice":1.12,
-    "totalQuantitySold":623,
-    "transactionCount":112,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20748,
-    "name":"KENSINGTON COFFEE SET",
-    "averagePrice":13.47,
-    "totalQuantitySold":57,
-    "transactionCount":34,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20749,
-    "name":"ASSORTED COLOUR MINI CASES",
-    "averagePrice":8.06,
-    "totalQuantitySold":1770,
-    "transactionCount":388,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20750,
-    "name":"RED RETROSPOT MINI CASES",
-    "averagePrice":8.12,
-    "totalQuantitySold":1748,
-    "transactionCount":387,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20751,
-    "name":"FUNKY WASHING UP GLOVES ASSORTED",
-    "averagePrice":2.34,
-    "totalQuantitySold":1003,
-    "transactionCount":224,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20752,
-    "name":"BLUE POLKADOT WASHING UP GLOVES",
-    "averagePrice":2.41,
-    "totalQuantitySold":414,
-    "transactionCount":150,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20754,
-    "name":"RETROSPOT RED WASHING UP GLOVES",
-    "averagePrice":2.51,
-    "totalQuantitySold":1458,
-    "transactionCount":308,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20755,
-    "name":"BLUE PAISLEY POCKET BOOK",
-    "averagePrice":0.99,
-    "totalQuantitySold":307,
-    "transactionCount":63,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20756,
-    "name":"GREEN FERN POCKET BOOK",
-    "averagePrice":0.85,
-    "totalQuantitySold":63,
-    "transactionCount":22,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20757,
-    "name":"RED DAISY POCKET BOOK",
-    "averagePrice":0.91,
-    "totalQuantitySold":167,
-    "transactionCount":36,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20758,
-    "name":"ABSTRACT CIRCLES POCKET BOOK",
-    "averagePrice":0.85,
-    "totalQuantitySold":162,
-    "transactionCount":45,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20759,
-    "name":"CHRYSANTHEMUM POCKET BOOK",
-    "averagePrice":0.85,
-    "totalQuantitySold":64,
-    "transactionCount":20,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20760,
-    "name":"GARDEN PATH POCKET BOOK",
-    "averagePrice":0.85,
-    "totalQuantitySold":69,
-    "transactionCount":22,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20761,
-    "name":"BLUE PAISLEY SKETCHBOOK",
-    "averagePrice":4.43,
-    "totalQuantitySold":123,
-    "transactionCount":66,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20762,
-    "name":"GREEN FERN SKETCHBOOK",
-    "averagePrice":4.15,
-    "totalQuantitySold":106,
-    "transactionCount":56,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20763,
-    "name":"DAISY SKETCHBOOK",
-    "averagePrice":3.98,
-    "totalQuantitySold":73,
-    "transactionCount":27,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20764,
-    "name":"ABSTRACT CIRCLES SKETCHBOOK",
-    "averagePrice":4.66,
-    "totalQuantitySold":144,
-    "transactionCount":78,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20765,
-    "name":"CHRYSANTHEMUM SKETCHBOOK",
-    "averagePrice":4.24,
-    "totalQuantitySold":104,
-    "transactionCount":61,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20766,
-    "name":"GARDEN PATH SKETCHBOOK",
-    "averagePrice":4.43,
-    "totalQuantitySold":124,
-    "transactionCount":60,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20767,
-    "name":"BLUE PAISLEY JOURNAL",
-    "averagePrice":2.86,
-    "totalQuantitySold":253,
-    "transactionCount":82,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20768,
-    "name":"GREEN FERN JOURNAL",
-    "averagePrice":2.65,
-    "totalQuantitySold":177,
-    "transactionCount":56,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20769,
-    "name":"DAISY JOURNAL",
-    "averagePrice":2.75,
-    "totalQuantitySold":80,
-    "transactionCount":34,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20770,
-    "name":"ABSTRACT CIRCLE JOURNAL",
-    "averagePrice":2.5,
-    "totalQuantitySold":185,
-    "transactionCount":73,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20771,
-    "name":"CHRYSANTHEMUM  JOURNAL",
-    "averagePrice":2.76,
-    "totalQuantitySold":103,
-    "transactionCount":41,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20772,
-    "name":"GARDEN PATH JOURNAL",
-    "averagePrice":2.75,
-    "totalQuantitySold":247,
-    "transactionCount":65,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20773,
-    "name":"BLUE PAISLEY NOTEBOOK",
-    "averagePrice":1.65,
-    "totalQuantitySold":56,
-    "transactionCount":24,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20774,
-    "name":"GREEN FERN NOTEBOOK",
-    "averagePrice":1.64,
-    "totalQuantitySold":86,
-    "transactionCount":45,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20775,
-    "name":"DAISY NOTEBOOK",
-    "averagePrice":1.72,
-    "totalQuantitySold":135,
-    "transactionCount":65,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20777,
-    "name":"CHRYSANTHEMUM NOTEBOOK",
-    "averagePrice":1.7,
-    "totalQuantitySold":169,
-    "transactionCount":80,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20778,
-    "name":"GARDEN PATH NOTEBOOK",
-    "averagePrice":1.65,
-    "totalQuantitySold":15,
-    "transactionCount":8,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20780,
-    "name":"BLACK EAR MUFF HEADPHONES",
-    "averagePrice":7.62,
-    "totalQuantitySold":48,
-    "transactionCount":30,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20781,
-    "name":"GOLD EAR MUFF HEADPHONES",
-    "averagePrice":5.76,
-    "totalQuantitySold":38,
-    "transactionCount":28,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20782,
-    "name":"CAMOUFLAGE EAR MUFF HEADPHONES",
-    "averagePrice":7.46,
-    "totalQuantitySold":54,
-    "transactionCount":28,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20785,
-    "name":"FUSCHIA RETRO BAR STOOL",
-    "averagePrice":39.15,
-    "totalQuantitySold":14,
-    "transactionCount":5,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20793,
-    "name":"BLUE TILED TRAY",
-    "averagePrice":6.75,
-    "totalQuantitySold":8,
-    "transactionCount":4,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20794,
-    "name":"BLUE  TILE HOOK",
-    "averagePrice":3.57,
-    "totalQuantitySold":99,
-    "transactionCount":28,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20795,
-    "name":"LARGE BLUE PROVENCAL CERAMIC BALL",
-    "averagePrice":2.65,
-    "totalQuantitySold":49,
-    "transactionCount":11,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20796,
-    "name":"SMALL BLUE PROVENCAL CERAMIC BALL",
-    "averagePrice":1.83,
-    "totalQuantitySold":62,
-    "transactionCount":9,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20798,
-    "name":"CLEAR MILKSHAKE GLASS",
-    "averagePrice":2.1,
-    "totalQuantitySold":36,
-    "transactionCount":5,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20801,
-    "name":"LARGE PINK GLASS SUNDAE DISH",
-    "averagePrice":1.61,
-    "totalQuantitySold":1013,
-    "transactionCount":82,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20802,
-    "name":"SMALL GLASS SUNDAE DISH CLEAR",
-    "averagePrice":1.94,
-    "totalQuantitySold":739,
-    "transactionCount":63,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20803,
-    "name":"SMALL PINK GLASS SUNDAE DISH",
-    "averagePrice":1.13,
-    "totalQuantitySold":945,
-    "transactionCount":41,
-    "country":"United Kingdom",
-    "currency":"GBP"
-  },
-  {
-    "productId":20816,
-    "name":"GOLD FLOWER CUSHION COVER",
-    "averagePrice":1.95,
-    "totalQuantitySold":8,
-    "transactionCount":2,
-    "country":"United Kingdom",
-    "currency":"GBP"
+    "id": 10002,
+    "name": "Inflatable Political Globe",
+    "sku": "SKU-10002",
+    "category": "general merchandise",
+    "price": 1.09,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "general-merchandise",
+      "inflatable",
+      "political",
+      "globe"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/10002-inflatable-political-globe/600/400",
+    "imageAlt": "Illustrative placeholder image for Inflatable Political Globe",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.09,
+      "currency": "GBP"
+    },
+    "country": "France",
+    "totalQuantitySold": 860,
+    "transactionCount": 71
+  },
+  {
+    "id": 10080,
+    "name": "Groovy Cactus Inflatable",
+    "sku": "SKU-10080",
+    "category": "general merchandise",
+    "price": 0.41,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "general-merchandise",
+      "groovy",
+      "cactus",
+      "inflatable"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/10080-groovy-cactus-inflatable/600/400",
+    "imageAlt": "Illustrative placeholder image for Groovy Cactus Inflatable",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.41,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 303,
+    "transactionCount": 22
+  },
+  {
+    "id": 10120,
+    "name": "Doggy Rubber",
+    "sku": "SKU-10120",
+    "category": "toys and gifts",
+    "price": 0.21,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "doggy",
+      "rubber"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/10120-doggy-rubber/600/400",
+    "imageAlt": "Illustrative placeholder image for Doggy Rubber",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.21,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 193,
+    "transactionCount": 30
+  },
+  {
+    "id": 10125,
+    "name": "Mini Funky Design Tapes",
+    "sku": "SKU-10125",
+    "category": "stationery",
+    "price": 0.86,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "mini",
+      "funky",
+      "design"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/10125-mini-funky-design-tapes/600/400",
+    "imageAlt": "Illustrative placeholder image for Mini Funky Design Tapes",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.86,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1296,
+    "transactionCount": 94
+  },
+  {
+    "id": 10133,
+    "name": "Colouring Pencils Brown Tube",
+    "sku": "SKU-10133",
+    "category": "stationery",
+    "price": 0.65,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "colouring",
+      "pencils",
+      "brown"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/10133-colouring-pencils-brown-tube/600/400",
+    "imageAlt": "Illustrative placeholder image for Colouring Pencils Brown Tube",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.65,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 2867,
+    "transactionCount": 198
+  },
+  {
+    "id": 10135,
+    "name": "Colouring Pencils Brown Tube",
+    "sku": "SKU-10135",
+    "category": "stationery",
+    "price": 1.41,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "colouring",
+      "pencils",
+      "brown"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/10135-colouring-pencils-brown-tube/600/400",
+    "imageAlt": "Illustrative placeholder image for Colouring Pencils Brown Tube",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.41,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 2231,
+    "transactionCount": 179
+  },
+  {
+    "id": 11001,
+    "name": "Asstd Design Racing Car Pen",
+    "sku": "SKU-11001",
+    "category": "stationery",
+    "price": 1.89,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "asstd",
+      "design",
+      "racing"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/11001-asstd-design-racing-car-pen/600/400",
+    "imageAlt": "Illustrative placeholder image for Asstd Design Racing Car Pen",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.89,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1615,
+    "transactionCount": 115
+  },
+  {
+    "id": 15030,
+    "name": "Fan Black Frame",
+    "sku": "SKU-15030",
+    "category": "home and kitchen",
+    "price": 0.29,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "black",
+      "frame"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/15030-fan-black-frame/600/400",
+    "imageAlt": "Illustrative placeholder image for Fan Black Frame",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.29,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 143,
+    "transactionCount": 13
+  },
+  {
+    "id": 15034,
+    "name": "Paper Pocket Traveling Fan",
+    "sku": "SKU-15034",
+    "category": "bags and travel",
+    "price": 0.37,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "paper",
+      "pocket",
+      "traveling"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/15034-paper-pocket-traveling-fan/600/400",
+    "imageAlt": "Illustrative placeholder image for Paper Pocket Traveling Fan",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.37,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 6591,
+    "transactionCount": 138
+  },
+  {
+    "id": 15036,
+    "name": "Assorted Colours Silk Fan",
+    "sku": "SKU-15036",
+    "category": "home and kitchen",
+    "price": 1.07,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "assorted",
+      "colours",
+      "silk"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/15036-assorted-colours-silk-fan/600/400",
+    "imageAlt": "Illustrative placeholder image for Assorted Colours Silk Fan",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.07,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 23826,
+    "transactionCount": 519
+  },
+  {
+    "id": 15039,
+    "name": "Sandalwood Fan",
+    "sku": "SKU-15039",
+    "category": "home and kitchen",
+    "price": 1.24,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "sandalwood"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/15039-sandalwood-fan/600/400",
+    "imageAlt": "Illustrative placeholder image for Sandalwood Fan",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.24,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 2091,
+    "transactionCount": 146
+  },
+  {
+    "id": 16008,
+    "name": "Small Folding Scissor(Pointed Edge)",
+    "sku": "SKU-16008",
+    "category": "stationery",
+    "price": 0.14,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "small",
+      "folding",
+      "scissor"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16008-small-folding-scissor-pointed-edge/600/400",
+    "imageAlt": "Illustrative placeholder image for Small Folding Scissor(Pointed Edge)",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.14,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 2892,
+    "transactionCount": 70
+  },
+  {
+    "id": 16010,
+    "name": "Folding Camping Scissor W/Knif & S",
+    "sku": "SKU-16010",
+    "category": "stationery",
+    "price": 0.12,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "folding",
+      "camping",
+      "scissor"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16010-folding-camping-scissor-w-knif-s/600/400",
+    "imageAlt": "Illustrative placeholder image for Folding Camping Scissor W/Knif & S",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.12,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 30,
+    "transactionCount": 3
+  },
+  {
+    "id": 16011,
+    "name": "Animal Stickers",
+    "sku": "SKU-16011",
+    "category": "stationery",
+    "price": 0.21,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "animal",
+      "stickers"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16011-animal-stickers/600/400",
+    "imageAlt": "Illustrative placeholder image for Animal Stickers",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.21,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1773,
+    "transactionCount": 47
+  },
+  {
+    "id": 16012,
+    "name": "Food/Drink Sponge Stickers",
+    "sku": "SKU-16012",
+    "category": "stationery",
+    "price": 0.21,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "food",
+      "drink",
+      "sponge"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16012-food-drink-sponge-stickers/600/400",
+    "imageAlt": "Illustrative placeholder image for Food/Drink Sponge Stickers",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.21,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1244,
+    "transactionCount": 37
+  },
+  {
+    "id": 16014,
+    "name": "Small Chinese Style Scissor",
+    "sku": "SKU-16014",
+    "category": "stationery",
+    "price": 0.4,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "small",
+      "chinese",
+      "style"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16014-small-chinese-style-scissor/600/400",
+    "imageAlt": "Illustrative placeholder image for Small Chinese Style Scissor",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.4,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 13328,
+    "transactionCount": 54
+  },
+  {
+    "id": 16015,
+    "name": "Medium Chinese Style Scissor",
+    "sku": "SKU-16015",
+    "category": "stationery",
+    "price": 0.49,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "medium",
+      "chinese",
+      "style"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16015-medium-chinese-style-scissor/600/400",
+    "imageAlt": "Illustrative placeholder image for Medium Chinese Style Scissor",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.49,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 662,
+    "transactionCount": 24
+  },
+  {
+    "id": 16016,
+    "name": "Large Chinese Style Scissor",
+    "sku": "SKU-16016",
+    "category": "stationery",
+    "price": 0.85,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "large",
+      "chinese",
+      "style"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16016-large-chinese-style-scissor/600/400",
+    "imageAlt": "Illustrative placeholder image for Large Chinese Style Scissor",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.85,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1273,
+    "transactionCount": 65
+  },
+  {
+    "id": 16033,
+    "name": "Mini Highlighter Pens",
+    "sku": "SKU-16033",
+    "category": "stationery",
+    "price": 0.12,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "mini",
+      "highlighter",
+      "pens"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16033-mini-highlighter-pens/600/400",
+    "imageAlt": "Illustrative placeholder image for Mini Highlighter Pens",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.12,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 840,
+    "transactionCount": 4
+  },
+  {
+    "id": 16043,
+    "name": "Pop Art Push Down Rubber",
+    "sku": "SKU-16043",
+    "category": "toys and gifts",
+    "price": 0.12,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "push",
+      "down",
+      "rubber"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16043-pop-art-push-down-rubber/600/400",
+    "imageAlt": "Illustrative placeholder image for Pop Art Push Down Rubber",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.12,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 98,
+    "transactionCount": 2
+  },
+  {
+    "id": 16045,
+    "name": "Popart Wooden Pencils Asst",
+    "sku": "SKU-16045",
+    "category": "stationery",
+    "price": 0.04,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "popart",
+      "wooden",
+      "pencils"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16045-popart-wooden-pencils-asst/600/400",
+    "imageAlt": "Illustrative placeholder image for Popart Wooden Pencils Asst",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.04,
+      "currency": "GBP"
+    },
+    "country": "Belgium",
+    "totalQuantitySold": 8900,
+    "transactionCount": 69
+  },
+  {
+    "id": 16046,
+    "name": "Teatime Pen Case & Pens",
+    "sku": "SKU-16046",
+    "category": "stationery",
+    "price": 0.85,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "teatime",
+      "case",
+      "pens"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16046-teatime-pen-case-pens/600/400",
+    "imageAlt": "Illustrative placeholder image for Teatime Pen Case & Pens",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.85,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 68,
+    "transactionCount": 17
+  },
+  {
+    "id": 16048,
+    "name": "Teatime Round Pencil Sharpener",
+    "sku": "SKU-16048",
+    "category": "stationery",
+    "price": 0.33,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "teatime",
+      "round",
+      "pencil"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16048-teatime-round-pencil-sharpener/600/400",
+    "imageAlt": "Illustrative placeholder image for Teatime Round Pencil Sharpener",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.33,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1461,
+    "transactionCount": 69
+  },
+  {
+    "id": 16049,
+    "name": "Teatime Gel Pens Asst",
+    "sku": "SKU-16049",
+    "category": "stationery",
+    "price": 0.24,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "teatime",
+      "pens",
+      "asst"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16049-teatime-gel-pens-asst/600/400",
+    "imageAlt": "Illustrative placeholder image for Teatime Gel Pens Asst",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.24,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 504,
+    "transactionCount": 5
+  },
+  {
+    "id": 16052,
+    "name": "Teatime Push Down Rubber",
+    "sku": "SKU-16052",
+    "category": "toys and gifts",
+    "price": 0.59,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "teatime",
+      "push",
+      "down"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16052-teatime-push-down-rubber/600/400",
+    "imageAlt": "Illustrative placeholder image for Teatime Push Down Rubber",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.59,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 479,
+    "transactionCount": 13
+  },
+  {
+    "id": 16054,
+    "name": "Popart Rect Pencil Sharpener Asst",
+    "sku": "SKU-16054",
+    "category": "stationery",
+    "price": 0.13,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "popart",
+      "rect",
+      "pencil"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16054-popart-rect-pencil-sharpener-asst/600/400",
+    "imageAlt": "Illustrative placeholder image for Popart Rect Pencil Sharpener Asst",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.13,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1166,
+    "transactionCount": 33
+  },
+  {
+    "id": 16216,
+    "name": "Letter Shape Pencil Sharpener",
+    "sku": "SKU-16216",
+    "category": "stationery",
+    "price": 0.15,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "letter",
+      "shape",
+      "pencil"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16216-letter-shape-pencil-sharpener/600/400",
+    "imageAlt": "Illustrative placeholder image for Letter Shape Pencil Sharpener",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.15,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 3333,
+    "transactionCount": 45
+  },
+  {
+    "id": 16218,
+    "name": "Cartoon  Pencil Sharpeners",
+    "sku": "SKU-16218",
+    "category": "stationery",
+    "price": 0.27,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "cartoon",
+      "pencil",
+      "sharpeners"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16218-cartoon-pencil-sharpeners/600/400",
+    "imageAlt": "Illustrative placeholder image for Cartoon  Pencil Sharpeners",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.27,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 3821,
+    "transactionCount": 64
+  },
+  {
+    "id": 16219,
+    "name": "House Shape Pencil Sharpener",
+    "sku": "SKU-16219",
+    "category": "stationery",
+    "price": 0.52,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "house",
+      "shape",
+      "pencil"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16219-house-shape-pencil-sharpener/600/400",
+    "imageAlt": "Illustrative placeholder image for House Shape Pencil Sharpener",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.52,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 3048,
+    "transactionCount": 100
+  },
+  {
+    "id": 16225,
+    "name": "Rattle Snake Eggs",
+    "sku": "SKU-16225",
+    "category": "toys and gifts",
+    "price": 1.46,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "rattle",
+      "snake",
+      "eggs"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16225-rattle-snake-eggs/600/400",
+    "imageAlt": "Illustrative placeholder image for Rattle Snake Eggs",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.46,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 815,
+    "transactionCount": 104
+  },
+  {
+    "id": 16235,
+    "name": "Recycled Pencil With Rabbit Eraser",
+    "sku": "SKU-16235",
+    "category": "stationery",
+    "price": 0.32,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "recycled",
+      "pencil",
+      "with"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16235-recycled-pencil-with-rabbit-eraser/600/400",
+    "imageAlt": "Illustrative placeholder image for Recycled Pencil With Rabbit Eraser",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.32,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 3104,
+    "transactionCount": 169
+  },
+  {
+    "id": 16236,
+    "name": "Kitty Pencil Erasers",
+    "sku": "SKU-16236",
+    "category": "stationery",
+    "price": 0.3,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "kitty",
+      "pencil",
+      "erasers"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16236-kitty-pencil-erasers/600/400",
+    "imageAlt": "Illustrative placeholder image for Kitty Pencil Erasers",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.3,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1438,
+    "transactionCount": 136
+  },
+  {
+    "id": 16237,
+    "name": "Sleeping Cat Erasers",
+    "sku": "SKU-16237",
+    "category": "stationery",
+    "price": 0.3,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "sleeping",
+      "erasers"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16237-sleeping-cat-erasers/600/400",
+    "imageAlt": "Illustrative placeholder image for Sleeping Cat Erasers",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.3,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 4994,
+    "transactionCount": 297
+  },
+  {
+    "id": 16238,
+    "name": "Party Time Pencil Erasers",
+    "sku": "SKU-16238",
+    "category": "stationery",
+    "price": 0.31,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "party",
+      "time",
+      "pencil"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16238-party-time-pencil-erasers/600/400",
+    "imageAlt": "Illustrative placeholder image for Party Time Pencil Erasers",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.31,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1398,
+    "transactionCount": 136
+  },
+  {
+    "id": 16254,
+    "name": "Transparent Acrylic Tape Dispenser",
+    "sku": "SKU-16254",
+    "category": "stationery",
+    "price": 1.31,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "transparent",
+      "acrylic",
+      "tape"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16254-transparent-acrylic-tape-dispenser/600/400",
+    "imageAlt": "Illustrative placeholder image for Transparent Acrylic Tape Dispenser",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.31,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 40,
+    "transactionCount": 17
+  },
+  {
+    "id": 16259,
+    "name": "Piece Of Camo Stationery Set",
+    "sku": "SKU-16259",
+    "category": "stationery",
+    "price": 0.1,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "piece",
+      "camo"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/16259-piece-of-camo-stationery-set/600/400",
+    "imageAlt": "Illustrative placeholder image for Piece Of Camo Stationery Set",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.1,
+      "currency": "GBP"
+    },
+    "country": "EIRE",
+    "totalQuantitySold": 3380,
+    "transactionCount": 31
+  },
+  {
+    "id": 17001,
+    "name": "Heavens Scent Fragrance Oils Asstd",
+    "sku": "SKU-17001",
+    "category": "accessories",
+    "price": 0.29,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "accessories",
+      "heavens",
+      "scent",
+      "fragrance"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/17001-heavens-scent-fragrance-oils-asstd/600/400",
+    "imageAlt": "Illustrative placeholder image for Heavens Scent Fragrance Oils Asstd",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.29,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 72,
+    "transactionCount": 1
+  },
+  {
+    "id": 17003,
+    "name": "Brocade Ring Purse",
+    "sku": "SKU-17003",
+    "category": "bags and travel",
+    "price": 0.36,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "brocade",
+      "ring",
+      "purse"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/17003-brocade-ring-purse/600/400",
+    "imageAlt": "Illustrative placeholder image for Brocade Ring Purse",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.36,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 23056,
+    "transactionCount": 242
+  },
+  {
+    "id": 17021,
+    "name": "Namaste Swagat Incense",
+    "sku": "SKU-17021",
+    "category": "general merchandise",
+    "price": 0.29,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "general-merchandise",
+      "namaste",
+      "swagat",
+      "incense"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/17021-namaste-swagat-incense/600/400",
+    "imageAlt": "Illustrative placeholder image for Namaste Swagat Incense",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.29,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 2427,
+    "transactionCount": 57
+  },
+  {
+    "id": 17038,
+    "name": "Porcelain Budah Incense Holder",
+    "sku": "SKU-17038",
+    "category": "home and kitchen",
+    "price": 0.42,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "porcelain",
+      "budah",
+      "incense"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/17038-porcelain-budah-incense-holder/600/400",
+    "imageAlt": "Illustrative placeholder image for Porcelain Budah Incense Holder",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.42,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1525,
+    "transactionCount": 34
+  },
+  {
+    "id": 17096,
+    "name": "Assorted Laquered Incense Holders",
+    "sku": "SKU-17096",
+    "category": "home and kitchen",
+    "price": 0.3,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "assorted",
+      "laquered",
+      "incense"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/17096-assorted-laquered-incense-holders/600/400",
+    "imageAlt": "Illustrative placeholder image for Assorted Laquered Incense Holders",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.3,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 2545,
+    "transactionCount": 24
+  },
+  {
+    "id": 17174,
+    "name": "Asstd Rasta Key-Chains",
+    "sku": "SKU-17174",
+    "category": "toys and gifts",
+    "price": 0.42,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "asstd",
+      "rasta",
+      "chains"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/17174-asstd-rasta-key-chains/600/400",
+    "imageAlt": "Illustrative placeholder image for Asstd Rasta Key-Chains",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.42,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 9,
+    "transactionCount": 3
+  },
+  {
+    "id": 18007,
+    "name": "Essential Balm 3.5G Tin In Envelope",
+    "sku": "SKU-18007",
+    "category": "accessories",
+    "price": 0.27,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "accessories",
+      "essential",
+      "balm",
+      "envelope"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/18007-essential-balm-3-5g-tin-in-envelope/600/400",
+    "imageAlt": "Illustrative placeholder image for Essential Balm 3.5G Tin In Envelope",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.27,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 5884,
+    "transactionCount": 31
+  },
+  {
+    "id": 20615,
+    "name": "Blue Polkadot Passport Cover",
+    "sku": "SKU-20615",
+    "category": "bags and travel",
+    "price": 2.56,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "blue",
+      "polkadot",
+      "passport"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20615-blue-polkadot-passport-cover/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Polkadot Passport Cover",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.56,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 309,
+    "transactionCount": 95
+  },
+  {
+    "id": 20616,
+    "name": "Cherry Blossom Passport Cover",
+    "sku": "SKU-20616",
+    "category": "bags and travel",
+    "price": 1.81,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "cherry",
+      "blossom",
+      "passport"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20616-cherry-blossom-passport-cover/600/400",
+    "imageAlt": "Illustrative placeholder image for Cherry Blossom Passport Cover",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.81,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 194,
+    "transactionCount": 71
+  },
+  {
+    "id": 20617,
+    "name": "First Class Passport Cover",
+    "sku": "SKU-20617",
+    "category": "bags and travel",
+    "price": 2.25,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "first",
+      "class",
+      "passport"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20617-first-class-passport-cover/600/400",
+    "imageAlt": "Illustrative placeholder image for First Class Passport Cover",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.25,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 93,
+    "transactionCount": 43
+  },
+  {
+    "id": 20618,
+    "name": "Queen Of The Skies Passport Cover",
+    "sku": "SKU-20618",
+    "category": "bags and travel",
+    "price": 2.03,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "queen",
+      "skies",
+      "passport"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20618-queen-of-the-skies-passport-cover/600/400",
+    "imageAlt": "Illustrative placeholder image for Queen Of The Skies Passport Cover",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.03,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 148,
+    "transactionCount": 76
+  },
+  {
+    "id": 20619,
+    "name": "Tropical Passport Cover",
+    "sku": "SKU-20619",
+    "category": "bags and travel",
+    "price": 2.14,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "tropical",
+      "passport",
+      "cover"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20619-tropical-passport-cover/600/400",
+    "imageAlt": "Illustrative placeholder image for Tropical Passport Cover",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.14,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 262,
+    "transactionCount": 99
+  },
+  {
+    "id": 20622,
+    "name": "Vippassport Cover",
+    "sku": "SKU-20622",
+    "category": "bags and travel",
+    "price": 2.4,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "vippassport",
+      "cover"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20622-vippassport-cover/600/400",
+    "imageAlt": "Illustrative placeholder image for Vippassport Cover",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.4,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 186,
+    "transactionCount": 52
+  },
+  {
+    "id": 20652,
+    "name": "Blue Polkadot Luggage Tag",
+    "sku": "SKU-20652",
+    "category": "bags and travel",
+    "price": 1.56,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "blue",
+      "polkadot",
+      "luggage"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20652-blue-polkadot-luggage-tag/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Polkadot Luggage Tag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.56,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 268,
+    "transactionCount": 81
+  },
+  {
+    "id": 20653,
+    "name": "Cherry Blossom Luggage Tag",
+    "sku": "SKU-20653",
+    "category": "bags and travel",
+    "price": 1.48,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "cherry",
+      "blossom",
+      "luggage"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20653-cherry-blossom-luggage-tag/600/400",
+    "imageAlt": "Illustrative placeholder image for Cherry Blossom Luggage Tag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.48,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 73,
+    "transactionCount": 33
+  },
+  {
+    "id": 20654,
+    "name": "First Class Luggage Tag",
+    "sku": "SKU-20654",
+    "category": "bags and travel",
+    "price": 1.38,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "first",
+      "class",
+      "luggage"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20654-first-class-luggage-tag/600/400",
+    "imageAlt": "Illustrative placeholder image for First Class Luggage Tag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.38,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 152,
+    "transactionCount": 50
+  },
+  {
+    "id": 20655,
+    "name": "Queen Of Skies Luggage Tag",
+    "sku": "SKU-20655",
+    "category": "bags and travel",
+    "price": 1.72,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "queen",
+      "skies",
+      "luggage"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20655-queen-of-skies-luggage-tag/600/400",
+    "imageAlt": "Illustrative placeholder image for Queen Of Skies Luggage Tag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.72,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 197,
+    "transactionCount": 99
+  },
+  {
+    "id": 20657,
+    "name": "Tropical Luggage Tag",
+    "sku": "SKU-20657",
+    "category": "bags and travel",
+    "price": 1.72,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "tropical",
+      "luggage"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20657-tropical-luggage-tag/600/400",
+    "imageAlt": "Illustrative placeholder image for Tropical Luggage Tag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.72,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 73,
+    "transactionCount": 33
+  },
+  {
+    "id": 20658,
+    "name": "Red Retrospot Luggage Tag",
+    "sku": "SKU-20658",
+    "category": "bags and travel",
+    "price": 1.75,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "retrospot",
+      "luggage"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20658-red-retrospot-luggage-tag/600/400",
+    "imageAlt": "Illustrative placeholder image for Red Retrospot Luggage Tag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.75,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 434,
+    "transactionCount": 108
+  },
+  {
+    "id": 20659,
+    "name": "Economy Luggage Tag",
+    "sku": "SKU-20659",
+    "category": "bags and travel",
+    "price": 1.63,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "economy",
+      "luggage"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20659-economy-luggage-tag/600/400",
+    "imageAlt": "Illustrative placeholder image for Economy Luggage Tag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.63,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 159,
+    "transactionCount": 65
+  },
+  {
+    "id": 20661,
+    "name": "Blue Polkadot Purse",
+    "sku": "SKU-20661",
+    "category": "bags and travel",
+    "price": 3.4,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "blue",
+      "polkadot",
+      "purse"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20661-blue-polkadot-purse/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Polkadot Purse",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 3.4,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 44,
+    "transactionCount": 33
+  },
+  {
+    "id": 20662,
+    "name": "First Class Holiday Purse",
+    "sku": "SKU-20662",
+    "category": "bags and travel",
+    "price": 2.88,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "first",
+      "class",
+      "holiday"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20662-first-class-holiday-purse/600/400",
+    "imageAlt": "Illustrative placeholder image for First Class Holiday Purse",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.88,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 31,
+    "transactionCount": 20
+  },
+  {
+    "id": 20663,
+    "name": "Queen Of The Skies Holiday Purse",
+    "sku": "SKU-20663",
+    "category": "bags and travel",
+    "price": 2.69,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "queen",
+      "skies",
+      "holiday"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20663-queen-of-the-skies-holiday-purse/600/400",
+    "imageAlt": "Illustrative placeholder image for Queen Of The Skies Holiday Purse",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.69,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 25,
+    "transactionCount": 20
+  },
+  {
+    "id": 20664,
+    "name": "Tropical Holiday Purse",
+    "sku": "SKU-20664",
+    "category": "bags and travel",
+    "price": 2.54,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "tropical",
+      "holiday",
+      "purse"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20664-tropical-holiday-purse/600/400",
+    "imageAlt": "Illustrative placeholder image for Tropical Holiday Purse",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.54,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 32,
+    "transactionCount": 18
+  },
+  {
+    "id": 20665,
+    "name": "Red Retrospot Purse",
+    "sku": "SKU-20665",
+    "category": "bags and travel",
+    "price": 4.07,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "retrospot",
+      "purse"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20665-red-retrospot-purse/600/400",
+    "imageAlt": "Illustrative placeholder image for Red Retrospot Purse",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.07,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 461,
+    "transactionCount": 156
+  },
+  {
+    "id": 20666,
+    "name": "Economy Holiday Purse",
+    "sku": "SKU-20666",
+    "category": "bags and travel",
+    "price": 1.71,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "economy",
+      "holiday",
+      "purse"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20666-economy-holiday-purse/600/400",
+    "imageAlt": "Illustrative placeholder image for Economy Holiday Purse",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.71,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 30,
+    "transactionCount": 17
+  },
+  {
+    "id": 20667,
+    "name": "Cherry Blossom Purse",
+    "sku": "SKU-20667",
+    "category": "bags and travel",
+    "price": 2.49,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "cherry",
+      "blossom",
+      "purse"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20667-cherry-blossom-purse/600/400",
+    "imageAlt": "Illustrative placeholder image for Cherry Blossom Purse",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.49,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 20,
+    "transactionCount": 16
+  },
+  {
+    "id": 20668,
+    "name": "Disco Ball Christmas Decoration",
+    "sku": "SKU-20668",
+    "category": "toys and gifts",
+    "price": 0.16,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "disco",
+      "ball",
+      "christmas"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20668-disco-ball-christmas-decoration/600/400",
+    "imageAlt": "Illustrative placeholder image for Disco Ball Christmas Decoration",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.16,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 12979,
+    "transactionCount": 222
+  },
+  {
+    "id": 20669,
+    "name": "Red Heart Luggage Tag",
+    "sku": "SKU-20669",
+    "category": "bags and travel",
+    "price": 1.69,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "heart",
+      "luggage"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20669-red-heart-luggage-tag/600/400",
+    "imageAlt": "Illustrative placeholder image for Red Heart Luggage Tag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.69,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 304,
+    "transactionCount": 101
+  },
+  {
+    "id": 20670,
+    "name": "Vip Holiday Purse",
+    "sku": "SKU-20670",
+    "category": "bags and travel",
+    "price": 3.24,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "holiday",
+      "purse"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20670-vip-holiday-purse/600/400",
+    "imageAlt": "Illustrative placeholder image for Vip Holiday Purse",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 3.24,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 14,
+    "transactionCount": 11
+  },
+  {
+    "id": 20671,
+    "name": "Blue Teatime Print Bowl",
+    "sku": "SKU-20671",
+    "category": "home and kitchen",
+    "price": 1.25,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "blue",
+      "teatime",
+      "print"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20671-blue-teatime-print-bowl/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Teatime Print Bowl",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.25,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 10,
+    "transactionCount": 2
+  },
+  {
+    "id": 20674,
+    "name": "Green Polkadot Bowl",
+    "sku": "SKU-20674",
+    "category": "home and kitchen",
+    "price": 1.56,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "green",
+      "polkadot",
+      "bowl"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20674-green-polkadot-bowl/600/400",
+    "imageAlt": "Illustrative placeholder image for Green Polkadot Bowl",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.56,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1576,
+    "transactionCount": 208
+  },
+  {
+    "id": 20675,
+    "name": "Blue Polkadot Bowl",
+    "sku": "SKU-20675",
+    "category": "home and kitchen",
+    "price": 1.59,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "blue",
+      "polkadot",
+      "bowl"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20675-blue-polkadot-bowl/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Polkadot Bowl",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.59,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 3121,
+    "transactionCount": 325
+  },
+  {
+    "id": 20676,
+    "name": "Red Retrospot Bowl",
+    "sku": "SKU-20676",
+    "category": "home and kitchen",
+    "price": 1.63,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "retrospot",
+      "bowl"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20676-red-retrospot-bowl/600/400",
+    "imageAlt": "Illustrative placeholder image for Red Retrospot Bowl",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.63,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 5076,
+    "transactionCount": 456
+  },
+  {
+    "id": 20677,
+    "name": "Pink Polkadot Bowl",
+    "sku": "SKU-20677",
+    "category": "home and kitchen",
+    "price": 1.65,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "pink",
+      "polkadot",
+      "bowl"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20677-pink-polkadot-bowl/600/400",
+    "imageAlt": "Illustrative placeholder image for Pink Polkadot Bowl",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.65,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 3676,
+    "transactionCount": 339
+  },
+  {
+    "id": 20678,
+    "name": "Large Black Diamante Hairslide",
+    "sku": "SKU-20678",
+    "category": "accessories",
+    "price": 1.65,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "accessories",
+      "large",
+      "black",
+      "diamante"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20678-large-black-diamante-hairslide/600/400",
+    "imageAlt": "Illustrative placeholder image for Large Black Diamante Hairslide",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.65,
+      "currency": "GBP"
+    },
+    "country": "EIRE",
+    "totalQuantitySold": 4,
+    "transactionCount": 1
+  },
+  {
+    "id": 20679,
+    "name": "Edwardian Parasol Red",
+    "sku": "SKU-20679",
+    "category": "accessories",
+    "price": 7.0,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "accessories",
+      "edwardian",
+      "parasol"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20679-edwardian-parasol-red/600/400",
+    "imageAlt": "Illustrative placeholder image for Edwardian Parasol Red",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 7.0,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1710,
+    "transactionCount": 327
+  },
+  {
+    "id": 20681,
+    "name": "Pink Polkadot Childrens Umbrella",
+    "sku": "SKU-20681",
+    "category": "accessories",
+    "price": 4.21,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "accessories",
+      "pink",
+      "polkadot",
+      "childrens"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20681-pink-polkadot-childrens-umbrella/600/400",
+    "imageAlt": "Illustrative placeholder image for Pink Polkadot Childrens Umbrella",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.21,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 140,
+    "transactionCount": 47
+  },
+  {
+    "id": 20682,
+    "name": "Red Retrospot Childrens Umbrella",
+    "sku": "SKU-20682",
+    "category": "accessories",
+    "price": 4.02,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "accessories",
+      "retrospot",
+      "childrens",
+      "umbrella"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20682-red-retrospot-childrens-umbrella/600/400",
+    "imageAlt": "Illustrative placeholder image for Red Retrospot Childrens Umbrella",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.02,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1241,
+    "transactionCount": 239
+  },
+  {
+    "id": 20684,
+    "name": "Strawberry Dream Childs Umbrella",
+    "sku": "SKU-20684",
+    "category": "accessories",
+    "price": 3.54,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "accessories",
+      "strawberry",
+      "dream",
+      "childs"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20684-strawberry-dream-childs-umbrella/600/400",
+    "imageAlt": "Illustrative placeholder image for Strawberry Dream Childs Umbrella",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 3.54,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 81,
+    "transactionCount": 36
+  },
+  {
+    "id": 20685,
+    "name": "Doormat Red Retrospot",
+    "sku": "SKU-20685",
+    "category": "home and kitchen",
+    "price": 8.95,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "doormat",
+      "retrospot"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20685-doormat-red-retrospot/600/400",
+    "imageAlt": "Illustrative placeholder image for Doormat Red Retrospot",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 8.95,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 4092,
+    "transactionCount": 699
+  },
+  {
+    "id": 20686,
+    "name": "Dolly Mixture Children'S Umbrella",
+    "sku": "SKU-20686",
+    "category": "accessories",
+    "price": 3.86,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "accessories",
+      "dolly",
+      "mixture",
+      "children"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20686-dolly-mixture-children-s-umbrella/600/400",
+    "imageAlt": "Illustrative placeholder image for Dolly Mixture Children'S Umbrella",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 3.86,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 270,
+    "transactionCount": 78
+  },
+  {
+    "id": 20694,
+    "name": "Floral Pink Monster",
+    "sku": "SKU-20694",
+    "category": "toys and gifts",
+    "price": 5.08,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "floral",
+      "pink",
+      "monster"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20694-floral-pink-monster/600/400",
+    "imageAlt": "Illustrative placeholder image for Floral Pink Monster",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 5.08,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 43,
+    "transactionCount": 17
+  },
+  {
+    "id": 20695,
+    "name": "Floral Blue Monster",
+    "sku": "SKU-20695",
+    "category": "toys and gifts",
+    "price": 4.25,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "floral",
+      "blue",
+      "monster"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20695-floral-blue-monster/600/400",
+    "imageAlt": "Illustrative placeholder image for Floral Blue Monster",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.25,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 5,
+    "transactionCount": 4
+  },
+  {
+    "id": 20696,
+    "name": "Floral Soft Car Toy",
+    "sku": "SKU-20696",
+    "category": "toys and gifts",
+    "price": 4.72,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "floral",
+      "soft"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20696-floral-soft-car-toy/600/400",
+    "imageAlt": "Illustrative placeholder image for Floral Soft Car Toy",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.72,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 54,
+    "transactionCount": 30
+  },
+  {
+    "id": 20697,
+    "name": "Little Green Monster Soft Toy",
+    "sku": "SKU-20697",
+    "category": "toys and gifts",
+    "price": 2.55,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "little",
+      "green",
+      "monster"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20697-little-green-monster-soft-toy/600/400",
+    "imageAlt": "Illustrative placeholder image for Little Green Monster Soft Toy",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.55,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 21,
+    "transactionCount": 13
+  },
+  {
+    "id": 20698,
+    "name": "Little Pink Monster Soft Toy",
+    "sku": "SKU-20698",
+    "category": "toys and gifts",
+    "price": 2.55,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "little",
+      "pink",
+      "monster"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20698-little-pink-monster-soft-toy/600/400",
+    "imageAlt": "Illustrative placeholder image for Little Pink Monster Soft Toy",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.55,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 17,
+    "transactionCount": 9
+  },
+  {
+    "id": 20699,
+    "name": "Mousey Long Legs Soft Toy",
+    "sku": "SKU-20699",
+    "category": "toys and gifts",
+    "price": 3.0,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "mousey",
+      "long",
+      "legs"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20699-mousey-long-legs-soft-toy/600/400",
+    "imageAlt": "Illustrative placeholder image for Mousey Long Legs Soft Toy",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 3.0,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 97,
+    "transactionCount": 41
+  },
+  {
+    "id": 20700,
+    "name": "Green Cat Floral Cushion Cover",
+    "sku": "SKU-20700",
+    "category": "home and kitchen",
+    "price": 4.98,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "green",
+      "floral",
+      "cushion"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20700-green-cat-floral-cushion-cover/600/400",
+    "imageAlt": "Illustrative placeholder image for Green Cat Floral Cushion Cover",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.98,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 73,
+    "transactionCount": 54
+  },
+  {
+    "id": 20701,
+    "name": "Pink Cat Floral Cushion Cover",
+    "sku": "SKU-20701",
+    "category": "home and kitchen",
+    "price": 4.07,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "pink",
+      "floral",
+      "cushion"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20701-pink-cat-floral-cushion-cover/600/400",
+    "imageAlt": "Illustrative placeholder image for Pink Cat Floral Cushion Cover",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.07,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 25,
+    "transactionCount": 18
+  },
+  {
+    "id": 20702,
+    "name": "Pink Padded Mobile",
+    "sku": "SKU-20702",
+    "category": "general merchandise",
+    "price": 4.34,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "general-merchandise",
+      "pink",
+      "padded",
+      "mobile"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20702-pink-padded-mobile/600/400",
+    "imageAlt": "Illustrative placeholder image for Pink Padded Mobile",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.34,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 135,
+    "transactionCount": 43
+  },
+  {
+    "id": 20703,
+    "name": "Blue Padded Soft Mobile",
+    "sku": "SKU-20703",
+    "category": "general merchandise",
+    "price": 4.25,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "general-merchandise",
+      "blue",
+      "padded",
+      "soft"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20703-blue-padded-soft-mobile/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Padded Soft Mobile",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.25,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1,
+    "transactionCount": 1
+  },
+  {
+    "id": 20704,
+    "name": "Mr Robot Soft Toy",
+    "sku": "SKU-20704",
+    "category": "toys and gifts",
+    "price": 5.85,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "robot",
+      "soft"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20704-mr-robot-soft-toy/600/400",
+    "imageAlt": "Illustrative placeholder image for Mr Robot Soft Toy",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 5.85,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 216,
+    "transactionCount": 44
+  },
+  {
+    "id": 20705,
+    "name": "Mrs Robot Soft Toy",
+    "sku": "SKU-20705",
+    "category": "toys and gifts",
+    "price": 4.81,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "robot",
+      "soft"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20705-mrs-robot-soft-toy/600/400",
+    "imageAlt": "Illustrative placeholder image for Mrs Robot Soft Toy",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.81,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 143,
+    "transactionCount": 28
+  },
+  {
+    "id": 20707,
+    "name": "Crazy Daisy Heart Decoration",
+    "sku": "SKU-20707",
+    "category": "toys and gifts",
+    "price": 1.09,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "toys-gifts",
+      "crazy",
+      "daisy",
+      "heart"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20707-crazy-daisy-heart-decoration/600/400",
+    "imageAlt": "Illustrative placeholder image for Crazy Daisy Heart Decoration",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.09,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 464,
+    "transactionCount": 149
+  },
+  {
+    "id": 20711,
+    "name": "Jumbo Bag Toys",
+    "sku": "SKU-20711",
+    "category": "bags and travel",
+    "price": 3.13,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "jumbo",
+      "toys"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20711-jumbo-bag-toys/600/400",
+    "imageAlt": "Illustrative placeholder image for Jumbo Bag Toys",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 3.13,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 5007,
+    "transactionCount": 524
+  },
+  {
+    "id": 20712,
+    "name": "Jumbo Bag Woodland Animals",
+    "sku": "SKU-20712",
+    "category": "bags and travel",
+    "price": 2.93,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "jumbo",
+      "woodland",
+      "animals"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20712-jumbo-bag-woodland-animals/600/400",
+    "imageAlt": "Illustrative placeholder image for Jumbo Bag Woodland Animals",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.93,
+      "currency": "GBP"
+    },
+    "country": "Germany",
+    "totalQuantitySold": 9773,
+    "transactionCount": 869
+  },
+  {
+    "id": 20713,
+    "name": "Jumbo Bag Owls",
+    "sku": "SKU-20713",
+    "category": "bags and travel",
+    "price": 2.77,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "jumbo",
+      "owls"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20713-jumbo-bag-owls/600/400",
+    "imageAlt": "Illustrative placeholder image for Jumbo Bag Owls",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.77,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 11444,
+    "transactionCount": 667
+  },
+  {
+    "id": 20716,
+    "name": "Party Food Shopper Bag",
+    "sku": "SKU-20716",
+    "category": "bags and travel",
+    "price": 1.32,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "party",
+      "food",
+      "shopper"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20716-party-food-shopper-bag/600/400",
+    "imageAlt": "Illustrative placeholder image for Party Food Shopper Bag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.32,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 400,
+    "transactionCount": 74
+  },
+  {
+    "id": 20717,
+    "name": "Strawberry Shopper Bag",
+    "sku": "SKU-20717",
+    "category": "bags and travel",
+    "price": 1.67,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "strawberry",
+      "shopper"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20717-strawberry-shopper-bag/600/400",
+    "imageAlt": "Illustrative placeholder image for Strawberry Shopper Bag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.67,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 2857,
+    "transactionCount": 418
+  },
+  {
+    "id": 20718,
+    "name": "Red Retrospot Shopper Bag",
+    "sku": "SKU-20718",
+    "category": "bags and travel",
+    "price": 1.78,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "retrospot",
+      "shopper"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20718-red-retrospot-shopper-bag/600/400",
+    "imageAlt": "Illustrative placeholder image for Red Retrospot Shopper Bag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.78,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 4776,
+    "transactionCount": 581
+  },
+  {
+    "id": 20719,
+    "name": "Woodland Charlotte Bag",
+    "sku": "SKU-20719",
+    "category": "bags and travel",
+    "price": 1.21,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "woodland",
+      "charlotte"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20719-woodland-charlotte-bag/600/400",
+    "imageAlt": "Illustrative placeholder image for Woodland Charlotte Bag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.21,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 13308,
+    "transactionCount": 848
+  },
+  {
+    "id": 20723,
+    "name": "Strawberry Charlotte Bag",
+    "sku": "SKU-20723",
+    "category": "bags and travel",
+    "price": 1.2,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "strawberry",
+      "charlotte"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20723-strawberry-charlotte-bag/600/400",
+    "imageAlt": "Illustrative placeholder image for Strawberry Charlotte Bag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.2,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 9798,
+    "transactionCount": 730
+  },
+  {
+    "id": 20724,
+    "name": "Red Retrospot Charlotte Bag",
+    "sku": "SKU-20724",
+    "category": "bags and travel",
+    "price": 1.15,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "retrospot",
+      "charlotte"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20724-red-retrospot-charlotte-bag/600/400",
+    "imageAlt": "Illustrative placeholder image for Red Retrospot Charlotte Bag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.15,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 17765,
+    "transactionCount": 1047
+  },
+  {
+    "id": 20725,
+    "name": "Lunch Bag Red Retrospot",
+    "sku": "SKU-20725",
+    "category": "bags and travel",
+    "price": 2.13,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "lunch",
+      "retrospot"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20725-lunch-bag-red-retrospot/600/400",
+    "imageAlt": "Illustrative placeholder image for Lunch Bag Red Retrospot",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.13,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 19553,
+    "transactionCount": 1595
+  },
+  {
+    "id": 20726,
+    "name": "Lunch Bag Woodland",
+    "sku": "SKU-20726",
+    "category": "bags and travel",
+    "price": 2.18,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "lunch",
+      "woodland"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20726-lunch-bag-woodland/600/400",
+    "imageAlt": "Illustrative placeholder image for Lunch Bag Woodland",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.18,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 9933,
+    "transactionCount": 1041
+  },
+  {
+    "id": 20727,
+    "name": "Lunch Bag  Black Skull.",
+    "sku": "SKU-20727",
+    "category": "bags and travel",
+    "price": 2.1,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "lunch",
+      "black",
+      "skull"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20727-lunch-bag-black-skull/600/400",
+    "imageAlt": "Illustrative placeholder image for Lunch Bag  Black Skull.",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.1,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 12240,
+    "transactionCount": 1328
+  },
+  {
+    "id": 20728,
+    "name": "Lunch Bag Cars Blue",
+    "sku": "SKU-20728",
+    "category": "bags and travel",
+    "price": 2.06,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "lunch",
+      "cars",
+      "blue"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20728-lunch-bag-cars-blue/600/400",
+    "imageAlt": "Illustrative placeholder image for Lunch Bag Cars Blue",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.06,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 11817,
+    "transactionCount": 1174
+  },
+  {
+    "id": 20731,
+    "name": "Posy Candy Bag",
+    "sku": "SKU-20731",
+    "category": "bags and travel",
+    "price": 1.09,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "bags-travel",
+      "posy",
+      "candy"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20731-posy-candy-bag/600/400",
+    "imageAlt": "Illustrative placeholder image for Posy Candy Bag",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.09,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 92,
+    "transactionCount": 16
+  },
+  {
+    "id": 20733,
+    "name": "Gold Mini Tape Measure",
+    "sku": "SKU-20733",
+    "category": "stationery",
+    "price": 0.85,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "gold",
+      "mini",
+      "tape"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20733-gold-mini-tape-measure/600/400",
+    "imageAlt": "Illustrative placeholder image for Gold Mini Tape Measure",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.85,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1236,
+    "transactionCount": 208
+  },
+  {
+    "id": 20734,
+    "name": "Silver Mini Tape Measure",
+    "sku": "SKU-20734",
+    "category": "stationery",
+    "price": 1.8,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "silver",
+      "mini",
+      "tape"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20734-silver-mini-tape-measure/600/400",
+    "imageAlt": "Illustrative placeholder image for Silver Mini Tape Measure",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.8,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 158,
+    "transactionCount": 27
+  },
+  {
+    "id": 20735,
+    "name": "Black Mini Tape Measure",
+    "sku": "SKU-20735",
+    "category": "stationery",
+    "price": 1.12,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "black",
+      "mini",
+      "tape"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20735-black-mini-tape-measure/600/400",
+    "imageAlt": "Illustrative placeholder image for Black Mini Tape Measure",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.12,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 623,
+    "transactionCount": 112
+  },
+  {
+    "id": 20748,
+    "name": "Kensington Coffee Set",
+    "sku": "SKU-20748",
+    "category": "home and kitchen",
+    "price": 13.47,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "kensington",
+      "coffee"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20748-kensington-coffee-set/600/400",
+    "imageAlt": "Illustrative placeholder image for Kensington Coffee Set",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 13.47,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 57,
+    "transactionCount": 34
+  },
+  {
+    "id": 20749,
+    "name": "Assorted Colour Mini Cases",
+    "sku": "SKU-20749",
+    "category": "general merchandise",
+    "price": 8.06,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "general-merchandise",
+      "assorted",
+      "colour",
+      "mini"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20749-assorted-colour-mini-cases/600/400",
+    "imageAlt": "Illustrative placeholder image for Assorted Colour Mini Cases",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 8.06,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1770,
+    "transactionCount": 388
+  },
+  {
+    "id": 20750,
+    "name": "Red Retrospot Mini Cases",
+    "sku": "SKU-20750",
+    "category": "general merchandise",
+    "price": 8.12,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "general-merchandise",
+      "retrospot",
+      "mini",
+      "cases"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20750-red-retrospot-mini-cases/600/400",
+    "imageAlt": "Illustrative placeholder image for Red Retrospot Mini Cases",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 8.12,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1748,
+    "transactionCount": 387
+  },
+  {
+    "id": 20751,
+    "name": "Funky Washing Up Gloves Assorted",
+    "sku": "SKU-20751",
+    "category": "general merchandise",
+    "price": 2.34,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "general-merchandise",
+      "funky",
+      "washing",
+      "gloves"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20751-funky-washing-up-gloves-assorted/600/400",
+    "imageAlt": "Illustrative placeholder image for Funky Washing Up Gloves Assorted",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.34,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1003,
+    "transactionCount": 224
+  },
+  {
+    "id": 20752,
+    "name": "Blue Polkadot Washing Up Gloves",
+    "sku": "SKU-20752",
+    "category": "general merchandise",
+    "price": 2.41,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "general-merchandise",
+      "blue",
+      "polkadot",
+      "washing"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20752-blue-polkadot-washing-up-gloves/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Polkadot Washing Up Gloves",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.41,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 414,
+    "transactionCount": 150
+  },
+  {
+    "id": 20754,
+    "name": "Retrospot Red Washing Up Gloves",
+    "sku": "SKU-20754",
+    "category": "general merchandise",
+    "price": 2.51,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "general-merchandise",
+      "retrospot",
+      "washing",
+      "gloves"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20754-retrospot-red-washing-up-gloves/600/400",
+    "imageAlt": "Illustrative placeholder image for Retrospot Red Washing Up Gloves",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.51,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1458,
+    "transactionCount": 308
+  },
+  {
+    "id": 20755,
+    "name": "Blue Paisley Pocket Book",
+    "sku": "SKU-20755",
+    "category": "stationery",
+    "price": 0.99,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "blue",
+      "paisley",
+      "pocket"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20755-blue-paisley-pocket-book/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Paisley Pocket Book",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.99,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 307,
+    "transactionCount": 63
+  },
+  {
+    "id": 20756,
+    "name": "Green Fern Pocket Book",
+    "sku": "SKU-20756",
+    "category": "stationery",
+    "price": 0.85,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "green",
+      "fern",
+      "pocket"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20756-green-fern-pocket-book/600/400",
+    "imageAlt": "Illustrative placeholder image for Green Fern Pocket Book",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.85,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 63,
+    "transactionCount": 22
+  },
+  {
+    "id": 20757,
+    "name": "Red Daisy Pocket Book",
+    "sku": "SKU-20757",
+    "category": "stationery",
+    "price": 0.91,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "daisy",
+      "pocket",
+      "book"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20757-red-daisy-pocket-book/600/400",
+    "imageAlt": "Illustrative placeholder image for Red Daisy Pocket Book",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.91,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 167,
+    "transactionCount": 36
+  },
+  {
+    "id": 20758,
+    "name": "Abstract Circles Pocket Book",
+    "sku": "SKU-20758",
+    "category": "stationery",
+    "price": 0.85,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "abstract",
+      "circles",
+      "pocket"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20758-abstract-circles-pocket-book/600/400",
+    "imageAlt": "Illustrative placeholder image for Abstract Circles Pocket Book",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.85,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 162,
+    "transactionCount": 45
+  },
+  {
+    "id": 20759,
+    "name": "Chrysanthemum Pocket Book",
+    "sku": "SKU-20759",
+    "category": "stationery",
+    "price": 0.85,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "chrysanthemum",
+      "pocket",
+      "book"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20759-chrysanthemum-pocket-book/600/400",
+    "imageAlt": "Illustrative placeholder image for Chrysanthemum Pocket Book",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.85,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 64,
+    "transactionCount": 20
+  },
+  {
+    "id": 20760,
+    "name": "Garden Path Pocket Book",
+    "sku": "SKU-20760",
+    "category": "stationery",
+    "price": 0.85,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "garden",
+      "path",
+      "pocket"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20760-garden-path-pocket-book/600/400",
+    "imageAlt": "Illustrative placeholder image for Garden Path Pocket Book",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 0.85,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 69,
+    "transactionCount": 22
+  },
+  {
+    "id": 20761,
+    "name": "Blue Paisley Sketchbook",
+    "sku": "SKU-20761",
+    "category": "stationery",
+    "price": 4.43,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "blue",
+      "paisley",
+      "sketchbook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20761-blue-paisley-sketchbook/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Paisley Sketchbook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.43,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 123,
+    "transactionCount": 66
+  },
+  {
+    "id": 20762,
+    "name": "Green Fern Sketchbook",
+    "sku": "SKU-20762",
+    "category": "stationery",
+    "price": 4.15,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "green",
+      "fern",
+      "sketchbook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20762-green-fern-sketchbook/600/400",
+    "imageAlt": "Illustrative placeholder image for Green Fern Sketchbook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.15,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 106,
+    "transactionCount": 56
+  },
+  {
+    "id": 20763,
+    "name": "Daisy Sketchbook",
+    "sku": "SKU-20763",
+    "category": "stationery",
+    "price": 3.98,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "daisy",
+      "sketchbook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20763-daisy-sketchbook/600/400",
+    "imageAlt": "Illustrative placeholder image for Daisy Sketchbook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 3.98,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 73,
+    "transactionCount": 27
+  },
+  {
+    "id": 20764,
+    "name": "Abstract Circles Sketchbook",
+    "sku": "SKU-20764",
+    "category": "stationery",
+    "price": 4.66,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "abstract",
+      "circles",
+      "sketchbook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20764-abstract-circles-sketchbook/600/400",
+    "imageAlt": "Illustrative placeholder image for Abstract Circles Sketchbook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.66,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 144,
+    "transactionCount": 78
+  },
+  {
+    "id": 20765,
+    "name": "Chrysanthemum Sketchbook",
+    "sku": "SKU-20765",
+    "category": "stationery",
+    "price": 4.24,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "chrysanthemum",
+      "sketchbook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20765-chrysanthemum-sketchbook/600/400",
+    "imageAlt": "Illustrative placeholder image for Chrysanthemum Sketchbook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.24,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 104,
+    "transactionCount": 61
+  },
+  {
+    "id": 20766,
+    "name": "Garden Path Sketchbook",
+    "sku": "SKU-20766",
+    "category": "stationery",
+    "price": 4.43,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "garden",
+      "path",
+      "sketchbook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20766-garden-path-sketchbook/600/400",
+    "imageAlt": "Illustrative placeholder image for Garden Path Sketchbook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 4.43,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 124,
+    "transactionCount": 60
+  },
+  {
+    "id": 20767,
+    "name": "Blue Paisley Journal",
+    "sku": "SKU-20767",
+    "category": "stationery",
+    "price": 2.86,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "blue",
+      "paisley",
+      "journal"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20767-blue-paisley-journal/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Paisley Journal",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.86,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 253,
+    "transactionCount": 82
+  },
+  {
+    "id": 20768,
+    "name": "Green Fern Journal",
+    "sku": "SKU-20768",
+    "category": "stationery",
+    "price": 2.65,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "green",
+      "fern",
+      "journal"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20768-green-fern-journal/600/400",
+    "imageAlt": "Illustrative placeholder image for Green Fern Journal",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.65,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 177,
+    "transactionCount": 56
+  },
+  {
+    "id": 20769,
+    "name": "Daisy Journal",
+    "sku": "SKU-20769",
+    "category": "stationery",
+    "price": 2.75,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "daisy",
+      "journal"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20769-daisy-journal/600/400",
+    "imageAlt": "Illustrative placeholder image for Daisy Journal",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.75,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 80,
+    "transactionCount": 34
+  },
+  {
+    "id": 20770,
+    "name": "Abstract Circle Journal",
+    "sku": "SKU-20770",
+    "category": "stationery",
+    "price": 2.5,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "abstract",
+      "circle",
+      "journal"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20770-abstract-circle-journal/600/400",
+    "imageAlt": "Illustrative placeholder image for Abstract Circle Journal",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.5,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 185,
+    "transactionCount": 73
+  },
+  {
+    "id": 20771,
+    "name": "Chrysanthemum  Journal",
+    "sku": "SKU-20771",
+    "category": "stationery",
+    "price": 2.76,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "chrysanthemum",
+      "journal"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20771-chrysanthemum-journal/600/400",
+    "imageAlt": "Illustrative placeholder image for Chrysanthemum  Journal",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.76,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 103,
+    "transactionCount": 41
+  },
+  {
+    "id": 20772,
+    "name": "Garden Path Journal",
+    "sku": "SKU-20772",
+    "category": "stationery",
+    "price": 2.75,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "garden",
+      "path",
+      "journal"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20772-garden-path-journal/600/400",
+    "imageAlt": "Illustrative placeholder image for Garden Path Journal",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.75,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 247,
+    "transactionCount": 65
+  },
+  {
+    "id": 20773,
+    "name": "Blue Paisley Notebook",
+    "sku": "SKU-20773",
+    "category": "stationery",
+    "price": 1.65,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "blue",
+      "paisley",
+      "notebook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20773-blue-paisley-notebook/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Paisley Notebook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.65,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 56,
+    "transactionCount": 24
+  },
+  {
+    "id": 20774,
+    "name": "Green Fern Notebook",
+    "sku": "SKU-20774",
+    "category": "stationery",
+    "price": 1.64,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "green",
+      "fern",
+      "notebook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20774-green-fern-notebook/600/400",
+    "imageAlt": "Illustrative placeholder image for Green Fern Notebook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.64,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 86,
+    "transactionCount": 45
+  },
+  {
+    "id": 20775,
+    "name": "Daisy Notebook",
+    "sku": "SKU-20775",
+    "category": "stationery",
+    "price": 1.72,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "daisy",
+      "notebook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20775-daisy-notebook/600/400",
+    "imageAlt": "Illustrative placeholder image for Daisy Notebook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.72,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 135,
+    "transactionCount": 65
+  },
+  {
+    "id": 20777,
+    "name": "Chrysanthemum Notebook",
+    "sku": "SKU-20777",
+    "category": "stationery",
+    "price": 1.7,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "chrysanthemum",
+      "notebook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20777-chrysanthemum-notebook/600/400",
+    "imageAlt": "Illustrative placeholder image for Chrysanthemum Notebook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.7,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 169,
+    "transactionCount": 80
+  },
+  {
+    "id": 20778,
+    "name": "Garden Path Notebook",
+    "sku": "SKU-20778",
+    "category": "stationery",
+    "price": 1.65,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "stationery",
+      "garden",
+      "path",
+      "notebook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20778-garden-path-notebook/600/400",
+    "imageAlt": "Illustrative placeholder image for Garden Path Notebook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.65,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 15,
+    "transactionCount": 8
+  },
+  {
+    "id": 20780,
+    "name": "Black Ear Muff Headphones",
+    "sku": "SKU-20780",
+    "category": "accessories",
+    "price": 7.62,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "accessories",
+      "black",
+      "muff",
+      "headphones"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20780-black-ear-muff-headphones/600/400",
+    "imageAlt": "Illustrative placeholder image for Black Ear Muff Headphones",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 7.62,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 48,
+    "transactionCount": 30
+  },
+  {
+    "id": 20781,
+    "name": "Gold Ear Muff Headphones",
+    "sku": "SKU-20781",
+    "category": "accessories",
+    "price": 5.76,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "accessories",
+      "gold",
+      "muff",
+      "headphones"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20781-gold-ear-muff-headphones/600/400",
+    "imageAlt": "Illustrative placeholder image for Gold Ear Muff Headphones",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 5.76,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 38,
+    "transactionCount": 28
+  },
+  {
+    "id": 20782,
+    "name": "Camouflage Ear Muff Headphones",
+    "sku": "SKU-20782",
+    "category": "accessories",
+    "price": 7.46,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "accessories",
+      "camouflage",
+      "muff",
+      "headphones"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20782-camouflage-ear-muff-headphones/600/400",
+    "imageAlt": "Illustrative placeholder image for Camouflage Ear Muff Headphones",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 7.46,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 54,
+    "transactionCount": 28
+  },
+  {
+    "id": 20785,
+    "name": "Fuschia Retro Bar Stool",
+    "sku": "SKU-20785",
+    "category": "general merchandise",
+    "price": 39.15,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "general-merchandise",
+      "fuschia",
+      "retro",
+      "stool"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20785-fuschia-retro-bar-stool/600/400",
+    "imageAlt": "Illustrative placeholder image for Fuschia Retro Bar Stool",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 39.15,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 14,
+    "transactionCount": 5
+  },
+  {
+    "id": 20793,
+    "name": "Blue Tiled Tray",
+    "sku": "SKU-20793",
+    "category": "home and kitchen",
+    "price": 6.75,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "blue",
+      "tiled",
+      "tray"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20793-blue-tiled-tray/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue Tiled Tray",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 6.75,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 8,
+    "transactionCount": 4
+  },
+  {
+    "id": 20794,
+    "name": "Blue  Tile Hook",
+    "sku": "SKU-20794",
+    "category": "home and kitchen",
+    "price": 3.57,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "blue",
+      "tile",
+      "hook"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20794-blue-tile-hook/600/400",
+    "imageAlt": "Illustrative placeholder image for Blue  Tile Hook",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 3.57,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 99,
+    "transactionCount": 28
+  },
+  {
+    "id": 20795,
+    "name": "Large Blue Provencal Ceramic Ball",
+    "sku": "SKU-20795",
+    "category": "home and kitchen",
+    "price": 2.65,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "large",
+      "blue",
+      "provencal"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20795-large-blue-provencal-ceramic-ball/600/400",
+    "imageAlt": "Illustrative placeholder image for Large Blue Provencal Ceramic Ball",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.65,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 49,
+    "transactionCount": 11
+  },
+  {
+    "id": 20796,
+    "name": "Small Blue Provencal Ceramic Ball",
+    "sku": "SKU-20796",
+    "category": "home and kitchen",
+    "price": 1.83,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "small",
+      "blue",
+      "provencal"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20796-small-blue-provencal-ceramic-ball/600/400",
+    "imageAlt": "Illustrative placeholder image for Small Blue Provencal Ceramic Ball",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.83,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 62,
+    "transactionCount": 9
+  },
+  {
+    "id": 20798,
+    "name": "Clear Milkshake Glass",
+    "sku": "SKU-20798",
+    "category": "home and kitchen",
+    "price": 2.1,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "clear",
+      "milkshake",
+      "glass"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20798-clear-milkshake-glass/600/400",
+    "imageAlt": "Illustrative placeholder image for Clear Milkshake Glass",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 2.1,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 36,
+    "transactionCount": 5
+  },
+  {
+    "id": 20801,
+    "name": "Large Pink Glass Sundae Dish",
+    "sku": "SKU-20801",
+    "category": "home and kitchen",
+    "price": 1.61,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "large",
+      "pink",
+      "glass"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20801-large-pink-glass-sundae-dish/600/400",
+    "imageAlt": "Illustrative placeholder image for Large Pink Glass Sundae Dish",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.61,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 1013,
+    "transactionCount": 82
+  },
+  {
+    "id": 20802,
+    "name": "Small Glass Sundae Dish Clear",
+    "sku": "SKU-20802",
+    "category": "home and kitchen",
+    "price": 1.94,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "small",
+      "glass",
+      "sundae"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20802-small-glass-sundae-dish-clear/600/400",
+    "imageAlt": "Illustrative placeholder image for Small Glass Sundae Dish Clear",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.94,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 739,
+    "transactionCount": 63
+  },
+  {
+    "id": 20803,
+    "name": "Small Pink Glass Sundae Dish",
+    "sku": "SKU-20803",
+    "category": "home and kitchen",
+    "price": 1.13,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "small",
+      "pink",
+      "glass"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20803-small-pink-glass-sundae-dish/600/400",
+    "imageAlt": "Illustrative placeholder image for Small Pink Glass Sundae Dish",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.13,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 945,
+    "transactionCount": 41
+  },
+  {
+    "id": 20816,
+    "name": "Gold Flower Cushion Cover",
+    "sku": "SKU-20816",
+    "category": "home and kitchen",
+    "price": 1.95,
+    "currency": "GBP",
+    "stock": null,
+    "rating": null,
+    "tags": [
+      "home-kitchen",
+      "gold",
+      "flower",
+      "cushion"
+    ],
+    "inStock": null,
+    "imageUrl": "https://picsum.photos/seed/20816-gold-flower-cushion-cover/600/400",
+    "imageAlt": "Illustrative placeholder image for Gold Flower Cushion Cover",
+    "imageSource": "Lorem Picsum – placeholder, not record-specific",
+    "imageCreditUrl": "https://picsum.photos/",
+    "pricing": {
+      "amount": 1.95,
+      "currency": "GBP"
+    },
+    "country": "United Kingdom",
+    "totalQuantitySold": 8,
+    "transactionCount": 2
   }
 ]

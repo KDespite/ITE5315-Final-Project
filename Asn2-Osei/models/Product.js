@@ -2,8 +2,8 @@
 const mongoose = require("mongoose");
 
 const productSchema = new mongoose.Schema({
-    productId: {
-        type: String,
+    id: {
+        type: Number,
         required: true,
         unique: true
     },
@@ -12,30 +12,51 @@ const productSchema = new mongoose.Schema({
         required: true,
         trim: true
     },
-    averagePrice: {
-        type: Number,
+    sku: {
+        type: String,
         required: true,
-        min: 0
+        unique: true
     },
-    totalQuantitySold: {
-        type: Number,
-        required: true,
-        min: 0
-    },
-    transactionCount: {
-        type: Number,
-        required: true,
-        min: 0
-    },
-    country: {
+    category: {
         type: String,
         required: true
     },
+    price: {
+        type: Number,
+        required: true,
+        min: 0
+    },
     currency: {
         type: String,
-        required: true,
-        default: "GBP"
-    }
+        required: true
+    },
+    stock: {
+        type: Number,
+        default: null
+    },
+    rating: {
+        type: Number,
+        default: null
+    },
+    tags: {
+        type: [String],
+        default: []
+    },
+    inStock: {
+        type: Boolean,
+        default: null
+    },
+    imageUrl: String,
+    imageAlt: String,
+    imageSource: String,
+    imageCreditUrl: String,
+    pricing: {
+        amount: Number,
+        currency: String
+    },
+    country: String,
+    totalQuantitySold: Number,
+    transactionCount: Number
 }, {
     timestamps: true
 });

@@ -1,4 +1,3 @@
-
 require("dotenv").config();
 
 const mongoose = require("mongoose");
@@ -13,23 +12,34 @@ const importProducts = async () => {
 
         console.log("Connected to MongoDB Atlas");
 
-        await Product.deleteMany({});
+        try {
+            await Product.collection.drop();
+            console.log("Old products collection removed");
+        } catch (error) {
+            if (error.code === 26 || error.codeName === "NamespaceNotFound") {
+                console.log("Old collection not found");
+            } else {
+                throw error;
+            }
+        }
 
-        const formattedProducts = products.map(product => ({
-            ...product,
-            productId: String(product.productId)
-        }));
+        await Product.createCollection();
+        await Product.syncIndexes();
 
-        await Product.insertMany(formattedProducts);
+        await Product.insertMany(products);
 
-        console.log(`${formattedProducts.length} products imported successfully`);
+        console.log(`${products.length} products imported successfully`);
 
         await mongoose.connection.close();
         console.log("Database connection closed");
 
     } catch (error) {
         console.error("Import failed:", error.message);
-        await mongoose.connection.close();
+
+        if (mongoose.connection.readyState !== 0) {
+            await mongoose.connection.close();
+        }
+
         process.exit(1);
     }
 };
