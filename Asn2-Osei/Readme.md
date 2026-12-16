@@ -247,5 +247,4 @@ Used Postman and MongoDB Compass to verify registration, login, authentication a
 ### Technologies
 Node.js, Express.js, MongoDB Atlas, Mongoose, bcryptjs, JWT and Postman.
 
-### Future Work
-Update existing route, Complete final documentation, Postman collection export and deployment.
+Deployment configured for Vercel on December 16, 2026
