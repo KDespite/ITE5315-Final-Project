@@ -227,3 +227,25 @@ Overall, this phase has improved my understanding of REST API development, Mongo
 ### API Base URL
 
 `http://localhost:5500`
+
+
+# Phase 3 – Authentication and Security
+
+Implemented user registration and login using bcryptjs password hashing and JWT authentication.
+
+### Completed
+- Created User Mongoose model.
+- Implemented secure password hashing.
+- Implemented user registration and login.
+- Created JWT authentication middleware.
+- Added protected user profile endpoint.
+- Implemented product ownership protection for create, update and delete operations.
+
+### Testing
+Used Postman and MongoDB Compass to verify registration, login, authentication and product ownership.
+
+### Technologies
+Node.js, Express.js, MongoDB Atlas, Mongoose, bcryptjs, JWT and Postman.
+
+### Future Work
+Update existing route, Complete final documentation, Postman collection export and deployment.
