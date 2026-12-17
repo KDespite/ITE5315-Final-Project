@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products?limit=100"
+method: GET
+queryParams:
+  limit: "100"
+settings: {}
+order: 7000

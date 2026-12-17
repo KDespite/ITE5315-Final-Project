@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{baseUrl}}/add"
+method: POST
+body:
+  type: urlencoded
+  content:
+    name: Test Wireless Headphones
+    category: Electronics
+    price: "70.99"
+settings: {}
+order: 11000

@@ -1,0 +1,5 @@
+$kind: http-request
+url: "{{baseUrl}}/data/999007"
+method: GET
+settings: {}
+order: 4000

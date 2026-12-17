@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/search?keyword=phone"
+method: GET
+queryParams:
+  keyword: phone
+settings: {}
+order: 5000

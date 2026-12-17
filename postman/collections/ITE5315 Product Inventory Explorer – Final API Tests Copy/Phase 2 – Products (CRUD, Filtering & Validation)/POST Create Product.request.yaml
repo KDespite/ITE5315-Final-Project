@@ -1,0 +1,26 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"id\": 999005,\r
+
+    \  \"name\": \"Wireless Headphones\",\r
+
+    \  \"sku\": \"HEAD-999005\",\r
+
+    \  \"category\": \"Electronics\",\r
+
+    \  \"price\": 59.99,\r
+
+    \  \"currency\": \"CAD\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0ucy}}"
+settings: {}
+order: 1000

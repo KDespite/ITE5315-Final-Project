@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products?sort=price&order=desc"
+method: GET
+queryParams:
+  sort: price
+  order: desc
+settings: {}
+order: 6000

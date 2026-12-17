@@ -1,0 +1,26 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"id\": 999008,\r
+
+    \  \"name\": \"Wireless Keyboard\",\r
+
+    \  \"sku\": \"LIVE-KEY-999008\",\r
+
+    \  \"category\": \"Electronics\",\r
+
+    \  \"price\": 50,\r
+
+    \  \"currency\": \"CAD\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_11uu}}"
+settings: {}
+order: 6000

@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products/999008"
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"price\": 55,\r
+
+    \  \"category\": \"Computer Accessories\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0o4c}}"
+settings: {}
+order: 7000

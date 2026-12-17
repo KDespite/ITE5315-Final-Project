@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products/999005"
+method: PUT
+body:
+  type: text
+  content: "{\r
+
+    \  \"name\": \"Wireless Headphones Pro\",\r
+
+    \  \"price\": 79.99,\r
+
+    \  \"stock\": 50\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0ucy}}"
+settings: {}
+order: 2000

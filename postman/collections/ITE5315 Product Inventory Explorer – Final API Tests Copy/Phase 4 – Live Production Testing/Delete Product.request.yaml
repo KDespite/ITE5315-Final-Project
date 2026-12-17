@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products/999008"
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_08l0}}"
+settings: {}
+order: 8000

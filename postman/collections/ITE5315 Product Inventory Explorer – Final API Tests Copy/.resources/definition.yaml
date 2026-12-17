@@ -1,0 +1,8 @@
+$kind: collection
+variables:
+  baseUrl: https://asn2-osei.vercel.app
+  json_web_token_11uu: ""
+  json_web_token_0o4c: ""
+  json_web_token_08l0: ""
+  json_web_token_0fxg: ""
+  testPassword: ""

@@ -1,0 +1,26 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products"
+method: POST
+body:
+  type: json
+  content: "\r
+
+    {\r
+
+    \  \"id\": 99999,\r
+
+    \  \"name\": \"Phase 3 Security Test Product\",\r
+
+    \  \"sku\": \"SKU-PHASE3-99999\",\r
+
+    \  \"category\": \"stationery\",\r
+
+    \  \"price\": 9.99,\r
+
+    \  \"currency\": \"GBP\"\r
+
+    }\r\n"
+auth:
+  type: noauth
+settings: {}
+order: 4000

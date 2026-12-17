@@ -1,0 +1,34 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products/999006"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"id\": 999006,\r
+
+    \    \"name\": \"Bluetooth Speaker\",\r
+
+    \    \"sku\": \"SPK-999006\",\r
+
+    \    \"category\": \"Electronics\",\r
+
+    \    \"price\": 89.99,\r
+
+    \    \"currency\": \"CAD\",\r
+
+    \    \"stock\": 25,\r
+
+    \    \"rating\": 4.5,\r
+
+    \    \"tags\": [\"speaker\", \"bluetooth\"],\r
+
+    \    \"inStock\": true\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0ucy}}"
+settings: {}
+order: 10000

@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products?category=general%20merchandise"
+method: GET
+queryParams:
+  category: general%20merchandise
+settings: {}
+order: 5000

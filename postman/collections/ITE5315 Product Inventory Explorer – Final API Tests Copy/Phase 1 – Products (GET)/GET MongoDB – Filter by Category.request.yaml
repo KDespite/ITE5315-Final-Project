@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/filter?category=Electronics"
+method: GET
+queryParams:
+  category: Electronics
+settings: {}
+order: 6000

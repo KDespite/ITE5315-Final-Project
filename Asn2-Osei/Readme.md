@@ -1,250 +1,374 @@
 # Product Inventory Explorer – Secure REST API
 
-## Project Overview
+## 1. Project Overview
 
-This project extends the Product Inventory Explorer developed in Assignment 2 into a secure REST API using Node.js, Express, MongoDB Atlas, and Mongoose.
+The Product Inventory Explorer is a secure REST API developed for the ITE5315 Individual Final Project at Humber Polytechnic.
 
-The application manages product information and provides API endpoints for retrieving and creating product records. Future development will introduce JWT authentication and additional security features.
+The application extends the original Product Inventory Explorer by providing database-backed product management, RESTful API endpoints, pagination, filtering, sorting, user authentication, and authorization.
 
-## Technologies Used
+The API uses Node.js and Express.js, with MongoDB Atlas as the cloud database and Mongoose for database operations. JWT authentication protects restricted operations and ensures users can only modify products they own.
+
+## 2. Technologies Used
 
 - Node.js
 - Express.js
 - MongoDB Atlas
 - Mongoose
 - JavaScript
+- bcryptjs
+- JSON Web Token (JWT)
+- Helmet
+- express-rate-limit
+- EJS
 - Postman
-- JSON
+- Vercel
 
-## Project Links
+## 3. Project Links
 
 - **GitHub Repository:** https://github.com/KDespite/ITE5315-Final-Project
+- **Deployed Application:** https://asn2-osei.vercel.app
+- **API Health Check:** https://asn2-osei.vercel.app/api/health
+- **Products Endpoint:** https://asn2-osei.vercel.app/api/products
 
-## Dataset
+## 4. Dataset
 
 The project uses the Online Retail dataset (`Online Retail.xlsx`).
 
-The original dataset contains retail transaction records. A Python script (`extract_products.py`) was used to prepare a catalogue of 150 unique products based on StockCode.
+A Python extraction script was used to prepare a product catalogue from the original retail transaction records.
 
-The prepared dataset contains:
+The prepared product records contain information such as:
 
 - Product ID
 - Product name
-- Average price
-- Total quantity sold
+- Stock Keeping Unit (SKU)
+- Price
+- Quantity sold
 - Transaction count
 - Country
 - Currency
 
-The prepared product records are stored in `data/products.json`.
+The prepared data is stored in JSON format and imported into MongoDB Atlas.
 
-## Database Configuration
+## 5. Database Configuration
 
-MongoDB Atlas is used as the cloud database.
+The application uses MongoDB Atlas.
 
-Database name: `ITE5315_FinalProject`
+**Database:** `ITE5315_FinalProject`
 
-Collection name: `products`
+**Collections:**
+- `products`
+- `users`
 
-Mongoose is used to define the Product schema and interact with MongoDB.
+Mongoose defines the database schemas and manages database operations.
 
-Database credentials are stored in the `.env` file and are excluded from Git using `.gitignore`.
+Database credentials and authentication secrets are stored in environment variables. The `.env` file is excluded from Git using `.gitignore`.
 
-## Current Implementation – Phase 1
+## 6. Implemented Features
 
-### Completed
+### Product Management
+- Retrieve all products.
+- Retrieve an individual product.
+- Create products.
+- Update products.
+- Delete products.
+- Pagination.
+- Filtering by category and currency.
+- Combined filtering.
+- Sorting by supported product fields.
+- Input validation and error responses.
 
-- Prepared a catalogue containing 150 unique products.
-- Created the MongoDB Atlas database and `products` collection.
-- Installed Mongoose and dotenv.
-- Configured the MongoDB Atlas connection.
-- Created the Product Mongoose model.
-- Imported 150 product records into MongoDB Atlas.
-- Implemented `GET /api/products`.
-- Tested the GET endpoint successfully, returning HTTP 200 OK and 150 products.
+### Authentication and Security
+- User registration.
+- Password hashing using bcryptjs.
+- User login.
+- JWT token generation and verification.
+- Protected API endpoints.
+- Authenticated user profile endpoint.
+- Product ownership authorization.
+- Prevention of unauthorized product modifications.
+- Security headers using Helmet.
+- Rate limiting for authentication endpoints.
 
-### In Progress
+## 7. API Documentation
 
-- `POST /api/products` has been implemented but currently returns HTTP 404 Not Found in testing. Further debugging is required.
+### Health and Product Endpoints
 
-### Pending
-
-- Debug and verify the POST endpoint.
-- Implement `GET /api/products/:id`.
-- Complete the Postman collection.
-- Test successful and unsuccessful API requests.
-- Implement JWT authentication and authorization.
-- Complete the remaining security requirements.
-- Deploy the completed secure REST API.
-
-## API Endpoints
-
-| Method | Endpoint | Description | Status |
+| Method | Endpoint | Purpose | Access |
 |---|---|---|---|
-| GET | `/api/products` | Retrieve all products from MongoDB | Tested – HTTP 200 |
-| POST | `/api/products` | Create a new product | Implemented – debugging required |
-| GET | `/api/products/:id` | Retrieve a product by ID | Pending |
+| GET | `/api/health` | Check API availability | Public |
+| GET | `/api/products` | Retrieve products with pagination and filtering | Public |
+| GET | `/api/products/:id` | Retrieve a product by ID | Public |
+| POST | `/api/products` | Create a product | Authenticated |
+| PUT | `/api/products/:id` | Update a product | Product owner |
+| DELETE | `/api/products/:id` | Delete a product | Product owner |
 
-## Running the Project Locally
+### Authentication Endpoints
 
-### 1. Install dependencies
+| Method | Endpoint | Purpose | Access |
+|---|---|---|---|
+| POST | `/api/auth/register` | Register a new user | Public |
+| POST | `/api/auth/login` | Authenticate a user and generate a JWT | Public |
+| GET | `/api/auth/me` | Retrieve authenticated user information | Authenticated |
+
+### Query Parameters
+
+| Parameter | Description | Example |
+|---|---|---|
+| `page` | Page number | `page=1` |
+| `limit` | Number of products per page (maximum 50) | `limit=10` |
+| `category` | Filter products by category | `category=Electronics` |
+| `currency` | Filter products by currency | `currency=CAD` |
+| `sort` | Field used for sorting | `sort=price` |
+| `order` | Sorting direction | `order=desc` |
+
+### Authentication
+
+Protected endpoints require a Bearer token in the Authorization header.
+
+```http
+Authorization: Bearer YOUR_JWT_TOKEN
+```
+
+Users must be authenticated to create products. Only the owner of a user-created product can update or delete that product.
+
+### Common HTTP Responses
+
+| Status | Meaning |
+|---|---|
+| 200 | Request successful |
+| 201 | Resource created successfully |
+| 400 | Invalid request or validation error |
+| 401 | Authentication required or invalid token |
+| 403 | Authenticated user does not have permission |
+| 404 | Resource not found |
+| 500 | Internal server error |
+
+## 8. Environment Variables
+
+Create a `.env` file in the project root for local development.
+
+Example:
+
+```env
+MONGODB_URI=your_mongodb_connection_string
+MONGO_DB_NAME=ITE5315_FinalProject
+JWT_SECRET=your_jwt_secret
+JWT_EXPIRES_IN=1d
+```
+
+Never commit the actual `.env` file, database credentials, JWT secrets, or real authentication tokens to GitHub.
+
+For deployment, configure the same environment variables in the Vercel project settings.
+
+A `.env.example` file is included to show the required environment variable names without exposing private credentials.
+
+## 9. Running the Project Locally
+
+### Step 1: Clone the repository
+
+```bash
+git clone https://github.com/KDespite/ITE5315-Final-Project.git
+```
+
+### Step 2: Open the project directory
+
+```bash
+cd Asn2-Osei
+```
+
+If the repository already opens directly inside the project folder, skip this command.
+
+### Step 3: Install dependencies
 
 ```bash
 npm install
 ```
 
-### 2. Configure environment variables
+### Step 4: Configure environment variables
 
-Create a `.env` file in the project root:
+Create a `.env` file and provide your MongoDB Atlas connection string and JWT configuration.
 
-```env
-MONGODB_URI=your_mongodb_connection_string
-MONGO_DB_NAME=ITE5315_FinalProject
-```
-
-Do not commit your actual database credentials to GitHub.
-
-### 3. Start the server
+### Step 5: Start the application
 
 ```bash
-node server.js
+npm start
 ```
 
-The application runs locally at:
+The local application runs at:
 
 ```text
 http://localhost:5500
 ```
 
-### 4. Test the GET endpoint
+### Step 6: Test the API
+
+Health endpoint:
+
+```text
+http://localhost:5500/api/health
+```
+
+Products endpoint:
 
 ```text
 http://localhost:5500/api/products
 ```
 
-The verified response currently contains 150 product records.
+Postman can be used to test the API endpoints.
 
-## Project Structure
+## 10. Deployment
+
+The application is deployed using Vercel.
+
+**Production URL:**
+
+https://asn2-osei.vercel.app
+
+MongoDB Atlas is used as the cloud database. Environment variables are configured through Vercel project settings rather than committed to the repository.
+
+The deployed API was tested to verify:
+
+- API health check.
+- Product retrieval.
+- User registration.
+- User authentication.
+- Product creation.
+- Product updating.
+- Product deletion.
+- Pagination and filtering.
+- Unauthorized request handling.
+- Product ownership authorization.
+
+### Deployment Issue and Resolution
+
+During deployment, the application initially returned a database connection error because the deployed environment could not establish a connection to MongoDB Atlas.
+
+The issue was investigated using Vercel deployment logs and MongoDB Atlas network access settings. After resolving the database connectivity configuration, the deployed health endpoint returned a successful response and the product API became accessible.
+
+## 11. Project Structure
 
 ```text
 Asn2-Osei/
+│
+├── api/
+│   └── index.js
 │
 ├── config/
 │   └── db.js
 │
 ├── data/
 │   ├── dataset-final.json
-│   ├── products.json
-│   └── Online Retail.xlsx
+│   └── products.json
+│
+├── middleware/
+│   └── authMiddleware.js
 │
 ├── models/
-│   └── Product.js
+│   ├── Product.js
+│   └── User.js
 │
 ├── public/
+├── routes/
 ├── views/
+├── tools/
 │
-├── importProducts.js
 ├── server.js
-├── .env
+├── importProducts.js
+├── package.json
+├── package-lock.json
+├── vercel.json
+├── .env.example
 ├── .gitignore
 └── README.md
 ```
 
-## Development Progress
+## 12. Testing
 
-Development is being completed in phases according to the ITE5315 Individual Final Project requirements.
+Postman was used to test the local and deployed API.
 
-The current focus is database integration, REST API functionality, API testing, and preparation for JWT-based security implementation.
+Testing included:
 
+- Successful user registration.
+- Successful user login.
+- Product retrieval.
+- Product creation.
+- Product updating.
+- Product deletion.
+- Pagination and filtering.
+- Invalid product ID.
+- Invalid pagination parameters.
+- Requests without authentication.
+- Unauthorized product modification.
+- Product ownership verification.
 
-## Phase 2 – Database Integration and REST API
+The deployed API returned successful responses for the tested operations. Negative tests also verified that unauthorized requests were rejected.
 
-### Project Progress
+The final Postman collection and test results are provided separately as part of the project submission.
 
-Phase 2 focuses on implementing persistent CRUD operations using Node.js, Express, Mongoose and MongoDB Atlas.
+## 13. Project Reflection
 
-### Database
-- Database: `ITE5315_FinalProject`
-- Collection: `products`
-- Total imported product records: 150
+Throughout this project, I developed a better understanding of REST API development, database integration, authentication, authorization, and deployment.
 
-### Implemented API Features
-- Retrieve all products.
-- Retrieve a single product by ID.
-- Create a new product.
-- Update an existing product.
-- Delete a product.
-- Pagination with a default limit of 10 and maximum limit of 50.
-- Filtering by category and currency.
-- Combined filtering.
-- Sorting by supported product fields.
+I learned how to use Mongoose to manage MongoDB records, implement CRUD operations, apply pagination and filtering, and protect API endpoints using JWT authentication.
 
-### Testing
-The API was tested using Postman. Tests confirmed successful product creation, retrieval, updating and deletion. Pagination, filtering, sorting and several invalid query scenarios were also tested.
+One of the important challenges was deploying the application and establishing a successful connection between Vercel and MongoDB Atlas. Troubleshooting the deployment logs and database network configuration helped me understand the differences between local development and a cloud-hosted environment.
 
-### Remaining Work
-- Complete malformed ID and request-body validation.
-- Implement centralized error-handling middleware.
-- Organize routes, controllers and services into separate files.
-- Export the updated Postman collection.
-- Complete final project documentation.
+Testing with Postman also helped me verify successful operations and identify how the API responds to invalid and unauthorized requests.
 
+Overall, this project improved my practical understanding of backend development, database management, API security, and application deployment.
 
-## Phase 2 Progress Reflection
+## 14. Academic Integrity and AI Use
 
-During Phase 2, I focused on connecting my Product Inventory Explorer API to MongoDB Atlas and implementing CRUD operations using Node.js, Express and Mongoose.
+AI tools were used as learning and development support during parts of this project, including troubleshooting, understanding technical concepts, and improving documentation. The implementation and testing were reviewed as part of the project development process.
 
-I successfully imported 150 product records into MongoDB Atlas and implemented endpoints to create, retrieve, update and delete products. I also tested pagination, filtering by category and currency, combined filtering, and sorting by price.
+## Final API Test Matrix – Phase 4
 
-Postman helped me test the API endpoints and verify database operations. I also learned how to troubleshoot validation issues and confirm that updates and deletions were reflected in the database.
+The following test cases were executed against the deployed Vercel API using Postman.
 
-I still need to complete some validation and error-handling improvements, organize routes, controllers and services into separate files, and finalize the Postman collection.
+| No. | Test Case | HTTP Method | Endpoint | Expected Status | Actual Status | Result |
+|---:|---|---|---|---:|---:|---|
+| 1 | API health check | GET | `/api/health` | 200 | 200 | PASS |
+| 2 | Retrieve products with pagination | GET | `/api/products?page=1&limit=10` | 200 | 200 | PASS |
+| 3 | Register first test user | POST | `/api/auth/register` | 201 | 201 | PASS |
+| 4 | Register second test user | POST | `/api/auth/register` | 201 | 201 | PASS |
+| 5 | Create a product with authentication | POST | `/api/products` | 201 | 201 | PASS |
+| 6 | Update a product owned by the authenticated user | PUT | `/api/products/:id` | 200 | 200 | PASS |
+| 7 | Delete a product owned by the authenticated user | DELETE | `/api/products/:id` | 200 | 200 | PASS |
+| 8 | Attempt to update another user's product | PUT | `/api/products/:id` | 403 | 403 | PASS |
+| 9 | Attempt product creation without authentication | POST | `/api/products` | 401 | 401 | PASS |
+| 10 | Submit an invalid product ID | GET | `/api/products/invalid-id` | 400 | 400 | PASS |
+| 11 | Submit invalid pagination parameters | GET | `/api/products?page=0&limit=100` | 400 | 400 | PASS |
+| 12 | Attempt to update a product that does not exist | PUT | `/api/products/999007` | 404 | 404 | PASS |
 
-Overall, this phase has improved my understanding of REST API development, MongoDB persistence, Mongoose and API testing.
+### Test Summary
 
+- Total test cases: 12
+- Passed: 12
+- Failed: 0
 
-## Phase 2 API Route Documentation
+### Testing Reflection
 
-| HTTP Method | Endpoint | Description | Expected Status |
-|---|---|---|---|
-| GET | `/api/products` | Retrieve all products with pagination, filtering and sorting | 200 |
-| GET | `/api/products/:id` | Retrieve a product by ID | 200 / 404 |
-| POST | `/api/products` | Create a new product | 201 / 400 |
-| PUT | `/api/products/:id` | Update an existing product | 200 / 400 / 404 |
-| DELETE | `/api/products/:id` | Delete an existing product | 200 / 404 |
+The deployed API was tested using Postman to verify its functionality, database operations, authentication, and authorization.
 
-### Query Parameters
+The tests confirmed that users could register and authenticate, retrieve products, and perform authorized product operations.
 
-| Parameter | Description | Example |
-|---|---|---|
-| `page` | Page number, starting at 1 | `page=1` |
-| `limit` | Products per page, maximum 50 | `limit=10` |
-| `category` | Filter by product category | `category=general merchandise` |
-| `currency` | Filter by currency | `currency=GBP` |
-| `sort` | Field used to sort products | `sort=price` |
-| `order` | Sorting direction | `order=desc` |
+Security testing also confirmed that unauthenticated requests were rejected with HTTP 401 and that users attempting to modify products belonging to another user received HTTP 403.
 
-### API Base URL
+Invalid product IDs, invalid pagination parameters, and missing products returned appropriate error responses.
 
-`http://localhost:5500`
+These tests demonstrate that the deployed API supports the main product management and security requirements of the project.
 
 
-# Phase 3 – Authentication and Security
+## Project Reflection – Product Inventory Explorer
 
-Implemented user registration and login using bcryptjs password hashing and JWT authentication.
+Developing the Product Inventory Explorer helped me strengthen my understanding of REST API development using Node.js, Express, MongoDB, and Mongoose.
 
-### Completed
-- Created User Mongoose model.
-- Implemented secure password hashing.
-- Implemented user registration and login.
-- Created JWT authentication middleware.
-- Added protected user profile endpoint.
-- Implemented product ownership protection for create, update and delete operations.
+Throughout this project, I implemented product management functionality, including creating, retrieving, updating, and deleting products. I also added pagination, filtering, sorting, user registration, JWT authentication, and ownership-based authorization to protect users' data.
 
-### Testing
-Used Postman and MongoDB Compass to verify registration, login, authentication and product ownership.
+One of the major challenges I encountered was deploying the application to Vercel and establishing a reliable connection to MongoDB Atlas. I investigated the deployment logs and resolved the database connectivity issue by correcting the Atlas network access configuration.
 
-### Technologies
-Node.js, Express.js, MongoDB Atlas, Mongoose, bcryptjs, JWT and Postman.
+Testing the API with Postman also helped me understand how to verify successful requests and handle errors such as unauthorized access, invalid IDs, and forbidden operations.
 
-Deployment configured for Vercel on December 16, 2026
+Overall, this project improved my confidence in backend development, database integration, API security, testing, and cloud deployment. It also taught me the importance of troubleshooting, documenting technical work, and testing applications in a production environment.
+
+I believe the knowledge and practical experience gained from this project will be valuable in my continued development as a software developer.

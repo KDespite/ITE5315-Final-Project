@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products/10002"
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Unauthorized Updated Product\",\r
+
+    \  \"price\": 99.99,\r
+
+    \  \"currency\": \"GBP\"\r
+
+    }"
+auth:
+  type: noauth
+settings: {}
+order: 6000

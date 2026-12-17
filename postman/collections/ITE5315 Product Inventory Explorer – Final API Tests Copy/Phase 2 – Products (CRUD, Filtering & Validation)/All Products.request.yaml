@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products"
+method: GET
+auth:
+  type: noauth
+settings: {}
+order: 8000

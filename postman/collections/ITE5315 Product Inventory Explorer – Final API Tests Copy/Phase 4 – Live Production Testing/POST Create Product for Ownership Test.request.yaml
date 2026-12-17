@@ -1,0 +1,26 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"id\": 999010,\r
+
+    \  \"name\": \"Ownership Test Product\",\r
+
+    \  \"sku\": \"OWN-999010\",\r
+
+    \  \"category\": \"Electronics\",\r
+
+    \  \"price\": 60,\r
+
+    \  \"currency\": \"CAD\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: ""
+settings: {}
+order: 12000

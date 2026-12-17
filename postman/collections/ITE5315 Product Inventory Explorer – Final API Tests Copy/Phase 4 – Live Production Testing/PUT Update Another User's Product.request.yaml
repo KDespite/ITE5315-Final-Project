@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/api/products/999010"
+method: PUT
+body:
+  type: json
+  content: "{\r\n  \"price\": 75\r\n}"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0fxg}}"
+settings: {}
+order: 13000
